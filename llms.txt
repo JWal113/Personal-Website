@@ -1,12 +1,12 @@
 # Jacob (Jake) Waldo
 
-> Personal portfolio website for Jacob Waldo — economics & data science student at USC, incoming Goldman Sachs Market Risk Intern, quantitative researcher, and artist.
+> Personal portfolio website for Jacob Waldo — economics & data science student at USC, incoming Goldman Sachs Risk Analyst, quantitative researcher, and artist.
 
 ## About
 
-Jake is a junior at the University of Southern California (B.S. Economics & Data Science, graduating Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
+Jake is a senior at the University of Southern California (B.S. Economics & Data Science, graduating Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
 
-He is an incoming Market Risk Intern at Goldman Sachs (Summer 2026, Dallas, TX) in the Market Risk Division.
+He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 2026, Dallas, TX) and has accepted a return offer as a full-time Risk Analyst starting Feb 2027.
 
 ## Research & Projects
 
@@ -18,14 +18,15 @@ He is an incoming Market Risk Intern at Goldman Sachs (Summer 2026, Dallas, TX) 
 
 ## Experience
 
-- **Goldman Sachs** — Incoming Market Risk Intern, Market Risk Division, Dallas TX (Summer 2026)
+- **Goldman Sachs** — Incoming Risk Analyst, Dallas TX (Feb 2027)
+- **Goldman Sachs** — AWM Summer Market Risk Analyst, Dallas TX (Jun–Aug 2026): briefed the Chief Market Risk Officer three times; built a team-wide app consolidating three risk systems (~4 hours saved per analyst weekly); automated daily KRI indices and heat map refresh, adding a REIT/mREIT real estate indicator with AR(1) smoothing
 - **USC Dornsife** — Supplemental Instruction Leader for ECON 317: Statistics for Economists (Aug 2025–Present); leads 3 sessions/week for ~100 students
 - **USC** — Undergraduate Research Assistant with Dr. James Alcala investigating LLM bias (Jun 2025–Jan 2026)
 
 ## Skills & Credentials
 
 - **Certification:** FRM® Part I — Passed August 2025, top quartile across all four exam domains
-- **Programming:** Python, NumPy, Pandas, Matplotlib, CuPy, SQL, Java, C++
+- **Programming:** Python, NumPy, Pandas, Matplotlib, CuPy, SQL, C++
 - **Quantitative Finance:** Monte Carlo Simulation, Derivatives Valuation, Fixed Income, Market Risk, Options Pricing
 - **Tools:** Bloomberg Terminal, Stata, Excel, LangGraph, Git, GPU Computing
 - **Mathematics:** Probability Theory, Linear Algebra, Econometrics, Multivariable Calculus, Time Series
