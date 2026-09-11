@@ -1,0 +1,4 @@
+# Source/working files — raw data and personal notes, not for the deployed site
+_sources/
+.DS_Store
+.claude/
