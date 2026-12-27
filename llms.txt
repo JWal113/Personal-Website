@@ -1,43 +1,33 @@
-# Jacob (Jake) Waldo
+# Jake Waldo
 
-> Personal portfolio website for Jacob Waldo — Risk Analyst at Goldman Sachs, quantitative researcher, and artist.
+> Jake (Jacob) Waldo is a risk analyst at Goldman Sachs in Dallas. He studied economics and data science at the University of Southern California (USC). This is his personal site, with his options pricing research, experience and artwork.
 
-## About
+"Jake Waldo" and "Jacob Waldo" are the same person. The website and résumé are the current sources for his role and dates.
 
-Jake studied at the University of Southern California (B.S. Economics & Data Science, Aug 2024 – Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
+## Main pages
 
-He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 2026, Dallas, TX) and returned full time as a Risk Analyst (from Jan 2027).
+- [Website](https://jakewaldo.com/): Research, experience, training, artwork and contact details on one page
+- [Résumé (PDF)](https://jakewaldo.com/Jacob_waldo_resume.pdf): One-page résumé
+- [LinkedIn](https://www.linkedin.com/in/jacobwaldo235): Professional profile
 
-## Research & Projects
+## Research and projects
 
-- **Early-Exercise Premium for American Puts** (2025, with Siddharth Papani and Alex Xie): Built a reusable framework that infers the early-exercise premium from American option chains alone — bounding it with put-call-parity no-arbitrage limits, then sampling within the bounds via Monte Carlo simulation (GPU-accelerated with CuPy, 26× speedup). Applied to a SPY $560 put chain using Bloomberg Terminal data; confirmed EEP falls as expiration nears and rises with implied volatility.
+- [Determinants of the Early-Exercise Premium for American Puts (PDF)](https://jakewaldo.com/EEP_Det_Paper.pdf): 2025 paper led by Jake Waldo, written with Siddharth Papani and Alex Xie at USC. It uses put-call parity to bound the premium on a SPY $560 put, then runs 1,000 Monte Carlo replications between those bounds. The premium rises with time to expiry and with implied volatility. It covers one option chain. Jake later scaled the pipeline to more than 25 million synthetic option rows and used GPU acceleration to cut runtime 26×.
+- [Language model bias research](https://jakewaldo.com/#llm-h): Research assistant work with Dr. James Alcala at USC, comparing viewpoint, sentiment and context across GPT-5, GPT-5 Nano, Gemini and models run through Ollama. Jake also built a LangGraph pipeline that cut review of a 40-page document from about an hour to under five minutes.
+- [College Fed Challenge](https://jakewaldo.com/#fed-h): Analyst on USC's five-person team in October 2025. The team argued to hold the federal funds rate at 4.00–4.25%.
 
-- **LLM Bias Detection Pipeline** (2025): LangGraph-powered pipeline investigating bias across GPT-5, GPT-5 Nano, Gemini, and models run through Ollama. MapReduce-style summarization reduces ~40-page document reviews from ~1 hour to under 5 minutes. Built in collaboration with Dr. James Alcala at USC.
+## Experience and education
 
-- **College Federal Reserve Challenge** (Oct 2025): National FOMC simulation competition. Analyzed Core CPI (2.9%), Core PCE (3.1%), and labor market conditions. Team recommendation: hold Fed Funds Rate at 4.00–4.25%.
+- [Experience](https://jakewaldo.com/#experience):
+  - Risk Analyst, Goldman Sachs, Dallas, from January 2027
+  - Summer Market Risk Analyst, Goldman Sachs Asset & Wealth Management, Dallas, June to August 2026
+  - Supplemental Instruction Leader for ECON 317 (Statistics for Economists), USC Dornsife, August 2025 to December 2026
+  - Undergraduate Research Assistant, USC, June 2025 to January 2026
+  - Manager on Duty, Palo Alto Swim and Sport, June to August 2024
+- Education: B.S. Economics and Data Science, USC, August 2024 to December 2026, GPA 3.97. Transferred from Chapman University, GPA 4.0.
+- [FRM Part I badge](https://my.garp.org/DigitalBadgeFRMI?id=003Po00000knEdgIAE): Passed the FRM Part I exam in August 2025, in the top quartile in all four areas. This is Part I only, not the full FRM certification.
 
-## Experience
+## Optional
 
-- **Goldman Sachs** — Risk Analyst, Dallas TX (from Jan 2027)
-- **Goldman Sachs** — AWM Summer Market Risk Analyst, Dallas TX (Jun–Aug 2026): briefed the Chief Market Risk Officer three times; built a team-wide app consolidating three risk systems (~4 hours saved per analyst weekly); automated daily KRI indices and heat map refresh, adding a REIT/mREIT real estate indicator with AR(1) smoothing
-- **USC Dornsife** — Supplemental Instruction Leader for ECON 317: Statistics for Economists (Aug 2025–Dec 2026); led 3 sessions/week for ~100 students
-- **USC** — Undergraduate Research Assistant with Dr. James Alcala investigating LLM bias (Jun 2025–Jan 2026)
-
-## Skills & Credentials
-
-- **Certification:** FRM® Part I — Passed August 2025, top quartile across all four exam domains
-- **Programming:** Python, NumPy, Pandas, Matplotlib, CuPy, SQL, C++
-- **Quantitative Finance:** Monte Carlo Simulation, Derivatives Valuation, Fixed Income, Market Risk, Options Pricing
-- **Tools:** Bloomberg Terminal, Stata, Excel, LangGraph, Git, GPU Computing
-- **Mathematics:** Probability Theory, Linear Algebra, Econometrics, Multivariable Calculus, Time Series
-
-## Art & Illustration
-
-Jake creates graphite, ink, and oil works exploring themes of psychology, the body, chronic stress, perfectionism, and social pressure. His featured 2025 piece — "The Body's Response to Chronic Anxiety and Stress" (ink, coffee wash, and acrylic on paper) — illustrates the biology of chronic stress including the HPA axis, allostatic load, and SAM system. A written breakdown explaining the scientific and emotional dimensions is available on the site.
-
-## Contact
-
-- **Email:** jake.l.waldo@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/jacobwaldo235
-- **Website:** https://jakewaldo.com
-- **FRM Badge:** https://my.garp.org/DigitalBadgeFRMI?id=003Po00000knEdgIAE
+- [Artwork](https://jakewaldo.com/#art): Ink, graphite and oil works about stress, perfectionism and social pressure
+- [The Body's Response to Chronic Anxiety and Stress (PDF)](https://jakewaldo.com/art_piece.pdf): Jake's written explanation of his 2025 ink drawing

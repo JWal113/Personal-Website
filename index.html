@@ -6,14 +6,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jake Waldo | Market risk, economics and data science</title>
-  <meta name="description" content="I’m Jake (Jacob) Waldo, a risk analyst at Goldman Sachs. See my options pricing research, experience and drawings.">
+  <title>Jake (Jacob) Waldo | Risk Analyst at Goldman Sachs</title>
+  <meta name="description" content="I’m Jake (Jacob) Waldo, a risk analyst at Goldman Sachs in Dallas and a USC economics and data science alum. See my options pricing research, résumé and art.">
   <meta name="author" content="Jake Waldo">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://jakewaldo.com/">
   <link rel="icon" href="/favicon.ico" sizes="any">
 
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jake Waldo">
   <meta property="og:url" content="https://jakewaldo.com/">
   <meta property="og:title" content="Jake Waldo">
   <meta property="og:description" content="Risk analyst at Goldman Sachs. Options pricing research, experience and drawings.">
@@ -26,20 +27,90 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Jacob Waldo",
-    "alternateName": "Jake Waldo",
-    "url": "https://jakewaldo.com/",
-    "image": "https://jakewaldo.com/headshot.webp",
-    "jobTitle": "Risk Analyst",
-    "worksFor": { "@type": "Organization", "name": "Goldman Sachs" },
-    "sameAs": ["https://www.linkedin.com/in/jacobwaldo235"],
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "University of Southern California",
-      "sameAs": "https://www.usc.edu"
-    },
-    "knowsAbout": ["Economics", "Data Science", "Financial Risk Management", "Econometrics", "Market Risk", "Options Pricing"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jakewaldo.com/#site",
+        "url": "https://jakewaldo.com/",
+        "name": "Jake Waldo"
+      },
+      {
+        "@type": "ProfilePage",
+        "url": "https://jakewaldo.com/",
+        "dateModified": "2026-12-26",
+        "isPartOf": {
+          "@id": "https://jakewaldo.com/#site"
+        },
+        "mainEntity": {
+          "@id": "https://jakewaldo.com/#jake"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jakewaldo.com/#jake",
+        "name": "Jake Waldo",
+        "alternateName": [
+          "Jacob Waldo",
+          "Jacob L. Waldo"
+        ],
+        "url": "https://jakewaldo.com/",
+        "image": "https://jakewaldo.com/headshot.webp",
+        "description": "Risk analyst at Goldman Sachs in Dallas.",
+        "jobTitle": "Risk Analyst",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Goldman Sachs",
+          "sameAs": "https://www.goldmansachs.com"
+        },
+        "workLocation": {
+          "@type": "Place",
+          "name": "Dallas, Texas"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Southern California",
+            "sameAs": "https://www.usc.edu"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Chapman University",
+            "sameAs": "https://www.chapman.edu"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/jacobwaldo235"
+        ],
+        "knowsAbout": [
+          "Market risk",
+          "Options pricing",
+          "Financial risk management",
+          "Econometrics",
+          "Economics",
+          "Data science"
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Determinants of the Early-Exercise Premium for American Puts",
+        "url": "https://jakewaldo.com/EEP_Det_Paper.pdf",
+        "datePublished": "2025",
+        "inLanguage": "en",
+        "author": [
+          {
+            "@id": "https://jakewaldo.com/#jake"
+          },
+          {
+            "@type": "Person",
+            "name": "Siddharth Papani"
+          },
+          {
+            "@type": "Person",
+            "name": "Alex Xie"
+          }
+        ]
+      }
+    ]
   }
   </script>
 
