@@ -71,7 +71,7 @@ h1 a { text-decoration-thickness: .055em; text-underline-offset: .1em; }
 .risk svg { position: absolute; inset: 0; }
 .risk, .draw { opacity: 0; }
 .hero:has(h1 a[href="#work"]:is(:hover, :focus-visible)) .risk,
-.hero:has(h1 a[href="#art"]:is(:hover, :focus-visible)) .draw { opacity: 1; }
+.hero:has(a[href="#art"]:is(:hover, :focus-visible)) .draw { opacity: 1; }
 @media (min-width: 60rem) {
   .hero { grid-template-columns: 4fr 8fr; }
   h1 { grid-column: 1 / -1; text-wrap: wrap; }
