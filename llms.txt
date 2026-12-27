@@ -1,18 +1,18 @@
 # Jacob (Jake) Waldo
 
-> Personal portfolio website for Jacob Waldo — economics & data science student at USC, incoming Goldman Sachs Risk Analyst, quantitative researcher, and artist.
+> Personal portfolio website for Jacob Waldo — incoming Goldman Sachs Risk Analyst, quantitative researcher, and artist.
 
 ## About
 
-Jake is a senior at the University of Southern California (B.S. Economics & Data Science, graduating Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
+Jake studied at the University of Southern California (B.S. Economics & Data Science, Aug 2024 – Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
 
 He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 2026, Dallas, TX) and has accepted a return offer as a full-time Risk Analyst starting Feb 2027.
 
 ## Research & Projects
 
-- **Early-Exercise Premium for American Puts** (2025): Built a reusable framework that infers the early-exercise premium from American option chains alone — bounding it with put-call-parity no-arbitrage limits, then sampling within the bounds via Monte Carlo simulation (GPU-accelerated with CuPy, 26× speedup). Applied to a SPY $560 put chain using Bloomberg Terminal data; confirmed EEP falls as expiration nears and rises with implied volatility.
+- **Early-Exercise Premium for American Puts** (2025, with Siddharth Papani and Alex Xie): Built a reusable framework that infers the early-exercise premium from American option chains alone — bounding it with put-call-parity no-arbitrage limits, then sampling within the bounds via Monte Carlo simulation (GPU-accelerated with CuPy, 26× speedup). Applied to a SPY $560 put chain using Bloomberg Terminal data; confirmed EEP falls as expiration nears and rises with implied volatility.
 
-- **LLM Bias Detection Pipeline** (2025): LangGraph-powered pipeline investigating bias across GPT-5, GPT-5 Nano, Ollama, and Gemini models. MapReduce-style summarization reduces ~40-page document reviews from ~1 hour to under 5 minutes. Built in collaboration with Dr. James Alcala at USC.
+- **LLM Bias Detection Pipeline** (2025): LangGraph-powered pipeline investigating bias across GPT-5, GPT-5 Nano, Gemini, and models run through Ollama. MapReduce-style summarization reduces ~40-page document reviews from ~1 hour to under 5 minutes. Built in collaboration with Dr. James Alcala at USC.
 
 - **College Federal Reserve Challenge** (Oct 2025): National FOMC simulation competition. Analyzed Core CPI (2.9%), Core PCE (3.1%), and labor market conditions. Team recommendation: hold Fed Funds Rate at 4.00–4.25%.
 

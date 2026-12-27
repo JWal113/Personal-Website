@@ -1,31 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jacob (Jake) Waldo | Personal Site — Economics, Data Science & Finance</title>
+  <meta charset="utf-8">
+  <!-- GitHub Pages cannot send security headers, so the policy lives here. Everything is served from this domain. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jake Waldo | Market risk, economics and data science</title>
+  <meta name="description" content="Jake (Jacob) Waldo is an incoming Risk Analyst at Goldman Sachs. He studied economics and data science at USC. See his options pricing research, experience and artwork.">
+  <meta name="author" content="Jake Waldo">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://jakewaldo.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
 
-  <!-- Primary SEO -->
-  <meta name="description" content="Personal site of Jake Waldo (Jacob Waldo) — incoming Goldman Sachs Risk Analyst (Feb 2027), former AWM Summer Market Risk Analyst, USC Economics & Data Science student, FRM® Part I (top quartile). Explore research, credentials, and work." />
-  <meta name="keywords" content="Jake Waldo, Jacob Waldo, Jacob L Waldo, jakewaldo, USC Economics, Data Science, FRM, Goldman Sachs, Market Risk, economist" />
-  <meta name="author" content="Jake Waldo" />
-  <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="canonical" href="https://jakewaldo.com/" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jakewaldo.com/">
+  <meta property="og:title" content="Jake Waldo">
+  <meta property="og:description" content="Incoming Risk Analyst at Goldman Sachs. Options pricing research, experience and artwork.">
+  <meta property="og:image" content="https://jakewaldo.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Jake Waldo measures market risk, teaches statistics and draws skeletons.">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Open Graph (LinkedIn, iMessage previews, etc.) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://jakewaldo.com/" />
-  <meta property="og:title" content="Jacob (Jake) Waldo | Personal Site — Economics, Data Science & Finance" />
-  <meta property="og:description" content="Personal site of Jake Waldo (Jacob Waldo) — incoming Goldman Sachs Risk Analyst (Feb 2027), former AWM Summer Market Risk Analyst, USC Economics & Data Science student, FRM® Part I (top quartile). Explore research, credentials, and work." />
-  <meta property="og:image" content="https://jakewaldo.com/headshot.png" />
-
-  <!-- Twitter / X card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Jacob (Jake) Waldo | Personal Site — Economics, Data Science & Finance" />
-  <meta name="twitter:description" content="Personal site of Jake Waldo (Jacob Waldo) — incoming Goldman Sachs Risk Analyst (Feb 2027), former AWM Summer Market Risk Analyst, USC Economics & Data Science student, FRM® Part I (top quartile). Explore research, credentials, and work." />
-  <meta name="twitter:image" content="https://jakewaldo.com/headshot.png" />
-
-  <!-- Structured data: Person schema (helps Google Knowledge Panel) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,10 +31,9 @@
     "alternateName": "Jake Waldo",
     "url": "https://jakewaldo.com/",
     "image": "https://jakewaldo.com/headshot.webp",
-    "jobTitle": "Incoming Risk Analyst",
-    "worksFor": { "@type": "Organization", "name": "Goldman Sachs" },
+    "jobTitle": "Incoming Risk Analyst, Goldman Sachs",
     "sameAs": ["https://www.linkedin.com/in/jacobwaldo235"],
-    "alumniOf": {
+    "affiliation": {
       "@type": "CollegeOrUniversity",
       "name": "University of Southern California",
       "sameAs": "https://www.usc.edu"
@@ -46,2430 +42,253 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <!-- Playfair Display is render-blocking — used in the hero h1, prevents FOUT flicker -->
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <!-- Inter + JetBrains Mono load asynchronously — not in the critical render path -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
-  <!-- Chart.js deferred — only needed for the interactive chart panel -->
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-  <!-- Preload the hero background — it's the LCP element -->
-  <link rel="preload" as="image" href="teaching.webp" fetchpriority="high" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:       #ffffff;
-      --bg2:      #f8fafc;
-      --bg3:      #f1f5f9;
-      --text:     #0f172a;
-      --text-dim: #64748b;
-      --text-mid: #334155;
-      --blue:     #1e40af;
-      --blue-mid: #3b82f6;
-      --blue-lt:  #eff6ff;
-      --blue-bd:  #bfdbfe;
-      --coral:    #e55252;
-      --coral-lt: #fff1f1;
-      --border:   #e2e8f0;
-      --shadow:   0 1px 3px rgba(0,0,0,.06), 0 4px 20px rgba(0,0,0,.05);
-      --shadow-md:0 4px 6px rgba(0,0,0,.07), 0 10px 30px rgba(0,0,0,.08);
-    }
-
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', sans-serif;
-      font-weight: 300;
-      line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    /* ── NAV ─────────────────────────────────────────────── */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1rem 4rem;
-      background: rgba(255,255,255,.92);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.1rem;
-      color: var(--blue);
-      text-decoration: none;
-      letter-spacing: .01em;
-    }
-    .nav-links { display: flex; gap: 2rem; list-style: none; }
-    .nav-links a {
-      color: var(--text-mid);
-      text-decoration: none;
-      font-size: .8rem;
-      font-weight: 500;
-      letter-spacing: .09em;
-      text-transform: uppercase;
-      transition: color .2s;
-    }
-    .nav-links a:hover { color: var(--blue); }
-
-    /* ── HERO ────────────────────────────────────────────── */
-    #hero {
-      position: relative;
-      overflow: hidden;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: stretch;
-      background: #0a0f1e;
-    }
-    /* Animated radial glow blob — top-left atmosphere */
-    .hero-glow {
-      position: absolute; z-index: 0; pointer-events: none;
-      width: 680px; height: 680px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(30,64,175,.22) 0%, transparent 65%);
-      top: -230px; left: -200px;
-      animation: heroGlow 9s ease-in-out infinite alternate;
-    }
-    @keyframes heroGlow {
-      from { transform: scale(1) translate(0, 0); opacity: .75; }
-      to   { transform: scale(1.13) translate(40px, 30px); opacity: 1; }
-    }
-    /* Subtle secondary glow — top-right of section, anchored to #hero */
-    #hero::before {
-      content: '';
-      position: absolute; z-index: 0; pointer-events: none;
-      width: 500px; height: 500px; border-radius: 50%;
-      background: radial-gradient(circle, rgba(56,189,248,.06) 0%, transparent 65%);
-      top: -120px; right: -60px;
-    }
-    .hero-inner {
-      position: relative; z-index: 2;
-      display: flex; flex-direction: column; justify-content: center;
-      padding: 3.5rem 2.5rem 3.5rem 5rem;
-      max-width: 100%;
-    }
-    /* Dot-grid texture behind text */
-    .hero-inner::before {
-      content: '';
-      position: absolute; inset: 0; z-index: -1; pointer-events: none;
-      background-image: radial-gradient(circle, rgba(255,255,255,.045) 1px, transparent 1px);
-      background-size: 30px 30px;
-    }
-    /* Right column: photo + SI context */
-    .hero-right {
-      position: relative; z-index: 2;
-      display: flex; flex-direction: column; justify-content: center;
-      padding: 3.5rem 3.5rem 3.5rem 1.5rem;
-      gap: 1.2rem;
-    }
-    /* Teaching photo — contained frame */
-    .hero-bg-photo {
-      position: relative; inset: auto; z-index: auto;
-      background-image: url('teaching.webp');
-      background-size: cover;
-      background-position: center center;
-      transform: none;
-      border-radius: 14px;
-      overflow: hidden;
-      aspect-ratio: 16 / 9;
-      width: 100%;
-      box-shadow: 0 22px 60px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.12);
-    }
-    /* Soft bottom vignette on photo */
-    .hero-bg-photo::after {
-      content: ''; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(to bottom, transparent 50%, rgba(10,15,30,.5) 100%);
-    }
-    /* SI context below photo — full width to match photo, no bottom margin */
-    .hero-context--desk {
-      display: flex;
-      width: 100%;
-      margin-bottom: 0;
-    }
-    .hero-eyebrow {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: .72rem;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      color: #93c5fd;
-      margin-bottom: 1rem;
-    }
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(3.2rem, 6vw, 5.2rem);
-      font-weight: 700;
-      line-height: 1.02;
-      color: #fff;
-      margin-bottom: 0;
-    }
-    h1 em { color: #93c5fd; font-style: italic; }
-    /* Blue accent stroke under the hero name */
-    .hero-inner h1::after {
-      content: '';
-      display: block;
-      width: 80px; height: 3px;
-      background: linear-gradient(to right, #3b82f6, rgba(59,130,246,0));
-      border-radius: 2px;
-      margin-top: 1rem;
-      margin-bottom: 1.4rem;
-    }
-    /* teaching context tag — sits right under the name */
-    .hero-context {
-      display: inline-flex; align-items: center; gap: .6rem;
-      background: rgba(255,255,255,.1);
-      border: 1px solid rgba(255,255,255,.2);
-      backdrop-filter: blur(8px);
-      border-radius: 6px;
-      padding: .45rem 1rem;
-      margin-bottom: 1.4rem;
-    }
-    .hero-context-bar {
-      width: 2px; height: 28px;
-      background: #3b82f6;
-      border-radius: 1px; flex-shrink: 0;
-    }
-    .hero-context-text { display: flex; flex-direction: column; gap: .1rem; }
-    .hero-context-top {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: .65rem; letter-spacing: .14em; text-transform: uppercase;
-      color: #93c5fd; line-height: 1;
-    }
-    .hero-context-bottom {
-      font-size: .85rem; font-weight: 500; color: rgba(255,255,255,.92);
-    }
-    .hero-tagline {
-      font-size: .97rem;
-      color: rgba(255,255,255,.75);
-      max-width: 520px;
-      margin-bottom: 1.8rem;
-      line-height: 1.8;
-    }
-    .hero-badges {
-      display: flex; flex-wrap: wrap; gap: .5rem;
-      margin-bottom: 2.2rem;
-    }
-    .badge {
-      display: inline-flex; align-items: center; gap: .4rem;
-      border: 1px solid rgba(255,255,255,.2);
-      border-radius: 100px;
-      padding: .28rem .9rem;
-      font-size: .73rem;
-      font-weight: 500;
-      color: rgba(255,255,255,.8);
-      background: rgba(255,255,255,.08);
-      backdrop-filter: blur(4px);
-    }
-    .badge.blue {
-      border-color: rgba(147,197,253,.4);
-      color: #93c5fd;
-      background: rgba(30,64,175,.35);
-    }
-    .badge .dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
-    .hero-cta { display: flex; gap: .9rem; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: .72rem 1.7rem;
-      border-radius: 6px; font-size: .82rem;
-      font-weight: 500; letter-spacing: .06em;
-      text-transform: uppercase; text-decoration: none;
-      transition: all .22s; cursor: pointer;
-    }
-    .btn-primary { background: var(--blue); color: #fff; border: 1px solid var(--blue); }
-    .btn-primary:hover { background: #1d3a99; border-color: #1d3a99; }
-    .btn-outline { background: rgba(255,255,255,.08); color: #fff; border: 1px solid rgba(255,255,255,.3); backdrop-filter: blur(4px); }
-    .btn-outline:hover { background: rgba(255,255,255,.15); border-color: rgba(255,255,255,.6); }
-
-
-    /* ── SECTION SHELL ────────────────────────────────────── */
-    section { padding: 6.5rem 4rem; }
-    .section-even { background: var(--bg2); }
-    .container { max-width: 1100px; margin: 0 auto; }
-    .section-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: .7rem; letter-spacing: .2em;
-      text-transform: uppercase; color: var(--blue); margin-bottom: .6rem;
-    }
-    .section-title {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      font-weight: 600; line-height: 1.2; color: var(--text);
-    }
-    .section-line { width: 40px; height: 3px; background: var(--blue); margin-top: .9rem; border-radius: 2px; }
-    .section-header { margin-bottom: 3.2rem; }
-    .divider { height: 1px; background: var(--border); }
-
-    /* ── ABOUT ────────────────────────────────────────────── */
-    .about-grid {
-      display: grid; grid-template-columns: 1fr 1.5fr; gap: 3.5rem; align-items: start;
-    }
-    .about-photo-wrap {
-      border-radius: 12px; overflow: hidden;
-      box-shadow: var(--shadow-md); aspect-ratio: 4/5;
-      border: 1px solid var(--border);
-    }
-    .about-photo {
-      width: 100%; height: 100%;
-      object-fit: cover; object-position: center 12%; display: block;
-    }
-    .about-right { display: flex; flex-direction: column; gap: 1.4rem; }
-    .about-text p { color: var(--text-mid); margin-bottom: 1rem; font-size: .95rem; line-height: 1.85; }
-    .about-text p:last-child { margin-bottom: 0; }
-    .about-text p strong { color: var(--text); font-weight: 600; }
-    .about-edu { display: flex; flex-direction: column; gap: 1rem; }
-    .edu-card {
-      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
-      padding: 1.3rem 1.5rem; box-shadow: var(--shadow);
-      border-left: 4px solid var(--blue);
-    }
-    .edu-school-row { display: flex; align-items: center; gap: .6rem; margin-bottom: .25rem; }
-    .edu-seal { width: 28px; height: 28px; object-fit: contain; opacity: .55; flex-shrink: 0; }
-    .edu-school { font-family: 'Playfair Display', serif; font-size: 1.05rem; }
-    .edu-degree { font-size: .82rem; color: var(--text-mid); margin-bottom: .2rem; }
-    .edu-detail { font-size: .78rem; color: var(--text-dim); font-style: italic; }
-    .edu-gpa {
-      display: inline-block; margin-top: .5rem;
-      font-size: .72rem; font-weight: 600;
-      background: var(--blue-lt); color: var(--blue);
-      border: 1px solid var(--blue-bd); border-radius: 100px; padding: .15rem .6rem;
-    }
-
-    /* ── EXPERIENCE TIMELINE / ACCORDION ─────────────────── */
-    .timeline { position: relative; padding-left: 1.8rem; display: flex; flex-direction: column; gap: .9rem; }
-    .timeline::before {
-      content: ''; position: absolute; left: 0; top: 8px; bottom: 0;
-      width: 2px; background: linear-gradient(to bottom, var(--blue), transparent);
-    }
-    .timeline-item { position: relative; }
-    .timeline-item::before {
-      content: ''; position: absolute; left: -2.5rem; top: 18px;
-      width: 9px; height: 9px; border-radius: 50%;
-      background: var(--blue); border: 2px solid var(--bg);
-      box-shadow: 0 0 0 3px var(--blue-bd); z-index: 1;
-    }
-    .timeline-header {
-      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-      cursor: pointer; user-select: none;
-      padding: .85rem 1.2rem;
-      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
-      transition: background .2s, border-color .2s;
-    }
-    .timeline-header:hover { background: var(--bg2); border-color: var(--blue-bd); }
-    .timeline-item.open .timeline-header {
-      background: var(--bg2); border-color: var(--blue-bd);
-      border-radius: 10px 10px 0 0; border-bottom-color: transparent;
-    }
-    .timeline-header-left { flex: 1; min-width: 0; }
-    .timeline-date {
-      font-family: 'JetBrains Mono', monospace; font-size: .68rem;
-      color: var(--blue); letter-spacing: .1em; margin-bottom: .2rem;
-    }
-    .timeline-role { font-family: 'Playfair Display', serif; font-size: 1.05rem; margin-bottom: .1rem; }
-    .timeline-org { font-size: .79rem; color: var(--text-dim); font-style: italic; }
-    .timeline-chevron {
-      flex-shrink: 0; color: var(--text-dim);
-      transition: transform .3s ease;
-    }
-    .timeline-item.open .timeline-chevron { transform: rotate(180deg); }
-    .timeline-body {
-      max-height: 0; overflow: hidden;
-      transition: max-height .35s ease;
-      background: var(--bg2); border: 1px solid var(--blue-bd); border-top: none;
-      border-radius: 0 0 10px 10px;
-    }
-    .timeline-body-inner { padding: .85rem 1.2rem 1rem; }
-    .timeline-item.open .timeline-body { max-height: 500px; }
-    .timeline-bullets { list-style: none; display: flex; flex-direction: column; gap: .4rem; }
-    .timeline-bullets li {
-      font-size: .87rem; color: var(--text-mid); padding-left: 1rem; position: relative;
-    }
-    .timeline-bullets li::before {
-      content: '–'; position: absolute; left: 0; color: var(--blue-mid); font-weight: 600;
-    }
-    .timeline-bullets li strong { color: var(--text); font-weight: 600; }
-
-    /* ── RESEARCH CAROUSEL ────────────────────────────────── */
-    .research-carousel-wrap { position: relative; }
-    .research-carousel-viewport { position: relative; overflow: hidden; }
-    .research-slide {
-      width: 100%; opacity: 0; visibility: hidden;
-      position: absolute; top: 0; left: 0;
-      pointer-events: none;
-      transition: opacity .3s ease, visibility .3s ease;
-    }
-    .research-slide.active {
-      opacity: 1; visibility: visible;
-      position: relative; pointer-events: auto;
-    }
-    /* Carousel tab nav */
-    .carousel-tabs-nav {
-      display: flex; align-items: stretch; gap: .7rem; margin-bottom: 1.4rem;
-    }
-    .carousel-tab-arr {
-      flex-shrink: 0; width: 34px; border-radius: 8px;
-      border: 1px solid var(--border); background: var(--bg);
-      color: var(--text-mid); cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: border-color .2s, color .2s, background .2s;
-    }
-    .carousel-tab-arr:hover { border-color: var(--blue-bd); color: var(--blue); background: var(--bg2); }
-    .carousel-tab-list { display: flex; gap: .55rem; flex: 1; }
-    .carousel-tab-item {
-      flex: 1; padding: .6rem .9rem; text-align: left;
-      background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
-      cursor: pointer; transition: border-color .2s, background .2s;
-      display: flex; flex-direction: column; gap: .18rem;
-    }
-    .carousel-tab-item:hover { border-color: var(--blue-bd); background: var(--bg2); }
-    .carousel-tab-item.active { border-color: var(--blue); background: var(--blue-lt); }
-    .cti-tag {
-      font-family: 'JetBrains Mono', monospace; font-size: .6rem;
-      letter-spacing: .1em; color: var(--blue); text-transform: uppercase;
-    }
-    .cti-title { font-size: .81rem; font-weight: 600; color: var(--text); }
-    .carousel-tab-item.active .cti-title { color: var(--blue); }
-    /* About+Exp merged section */
-    .about-exp-header {
-      display: flex; align-items: center; gap: 1rem; margin: 2.8rem 0 1.6rem;
-    }
-    .about-exp-label {
-      font-family: 'JetBrains Mono', monospace; font-size: .7rem;
-      color: var(--blue); letter-spacing: .12em; white-space: nowrap;
-    }
-    .about-exp-line { flex: 1; height: 1px; background: var(--border); }
-    .edu-prev {
-      font-size: .76rem; color: var(--text-dim); font-style: italic;
-      padding-top: .6rem; border-top: 1px solid var(--border); line-height: 1.5;
-    }
-    /* Skills + Certs merged */
-    .skills-certs-grid {
-      display: grid; grid-template-columns: 1fr 1.5fr; gap: 3rem; align-items: start;
-    }
-    .research-card {
-      background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
-      overflow: hidden; box-shadow: var(--shadow);
-    }
-    .rc-header {
-      display: flex; gap: 1.8rem; padding: 2rem 2.2rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .rc-tag-col { flex-shrink: 0; padding-top: .2rem; }
-    .rc-tag {
-      font-family: 'JetBrains Mono', monospace; font-size: .68rem;
-      letter-spacing: .12em; text-transform: uppercase;
-      color: var(--blue); display: block; margin-bottom: .5rem;
-    }
-    .rc-title { font-family: 'Playfair Display', serif; font-size: 1.25rem; margin-bottom: .6rem; }
-    .rc-desc { font-size: .88rem; color: var(--text-mid); margin-bottom: 1rem; line-height: 1.75; }
-    .rc-pills { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .9rem; }
-    .pill {
-      font-size: .7rem; font-weight: 500; color: var(--text-dim);
-      background: var(--bg2); border: 1px solid var(--border);
-      border-radius: 100px; padding: .18rem .65rem;
-    }
-    .rc-link {
-      display: inline-flex; align-items: center; gap: .4rem;
-      font-size: .8rem; font-weight: 500; color: var(--blue);
-      text-decoration: none; border-bottom: 1px solid transparent;
-      transition: border-color .2s;
-    }
-    .rc-link:hover { border-color: var(--blue); }
-    .rc-link svg { width: 13px; height: 13px; }
-
-    /* Fed challenge image */
-    .fed-proof {
-      padding: 1.5rem 2.2rem;
-      background: var(--bg2);
-    }
-    .fed-label {
-      font-family: 'JetBrains Mono', monospace; font-size: .68rem;
-      letter-spacing: .12em; text-transform: uppercase; color: var(--text-dim);
-      margin-bottom: .8rem;
-    }
-    .fed-img-container {
-      border-radius: 8px; overflow: hidden;
-      border: 1px solid var(--border); max-width: 680px; margin: 0 auto;
-      box-shadow: var(--shadow);
-    }
-    /* actual screenshot if it exists */
-    .fed-screenshot {
-      width: 100%; display: block; aspect-ratio: 1600 / 808;
-    }
-    /* stylized fallback slide (shown if image missing) */
-    .fed-slide-fallback {
-      display: none;
-      background: #ffffff;
-      font-family: 'Playfair Display', serif;
-    }
-    .fed-slide-fallback.show { display: block; }
-    .fed-slide-header {
-      background: #1b3a6b; color: #fff;
-      padding: .7rem 1.4rem;
-      font-family: 'Inter', sans-serif; font-weight: 600;
-      font-size: .85rem; text-align: center; letter-spacing: .04em;
-    }
-    .fed-slide-body {
-      padding: 1.8rem 2rem;
-      display: flex; align-items: center; gap: 2rem;
-    }
-    .fed-slide-text h3 {
-      font-family: 'Playfair Display', serif; color: #1b3a6b;
-      font-size: 1.15rem; line-height: 1.35; margin-bottom: .3rem;
-    }
-    .fed-slide-text p { font-size: .75rem; color: var(--text-dim); font-family: 'Inter', sans-serif; }
-    /* Fed seal SVG */
-    .fed-seal { flex-shrink: 0; }
-
-    /* ── EEP INTERACTIVE CHART ────────────────────────────── */
-    .eep-chart-section {
-      padding: 2rem 2.2rem;
-      border-top: 1px solid var(--border);
-      background: var(--bg);
-    }
-    .chart-header {
-      display: flex; justify-content: space-between; align-items: flex-start;
-      margin-bottom: 1.4rem; flex-wrap: wrap; gap: 1rem;
-    }
-    .chart-title { font-family: 'Playfair Display', serif; font-size: 1.05rem; }
-    .chart-subtitle { font-size: .78rem; color: var(--text-dim); margin-top: .2rem; }
-    .chart-tabs {
-      display: flex; gap: 0; border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
-    }
-    .chart-tab {
-      padding: .4rem .9rem; font-size: .75rem; font-weight: 500; cursor: pointer;
-      border: none; background: transparent; color: var(--text-dim);
-      transition: all .18s;
-    }
-    .chart-tab.active { background: var(--blue); color: #fff; }
-    .chart-tab:not(:last-child) { border-right: 1px solid var(--border); }
-    .chart-panel { display: none; }
-    .chart-panel.active { display: block; }
-    .chart-canvas-wrap { position: relative; height: 280px; }
-    .chart-canvas-wrap canvas { width: 100% !important; height: 100% !important; }
-    /* Sensitivity controls */
-    .sens-controls {
-      display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1rem; flex-wrap: wrap;
-    }
-    .sens-label { font-size: .78rem; color: var(--text-dim); }
-    .sens-label strong { color: var(--text); }
-    input[type=range] {
-      -webkit-appearance: none; appearance: none;
-      width: 200px; height: 4px; background: var(--border); border-radius: 2px; cursor: pointer;
-    }
-    input[type=range]::-webkit-slider-thumb {
-      -webkit-appearance: none; width: 16px; height: 16px;
-      border-radius: 50%; background: var(--blue); cursor: pointer;
-    }
-    .sens-result {
-      display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 1rem;
-    }
-    .sens-card {
-      flex: 1; min-width: 180px;
-      background: var(--blue-lt); border: 1px solid var(--blue-bd);
-      border-radius: 8px; padding: 1rem 1.2rem;
-    }
-    .sens-card.coral { background: var(--coral-lt); border-color: #fecaca; }
-    .sens-card-num { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--blue); }
-    .sens-card.coral .sens-card-num { color: var(--coral); }
-    .sens-card-label { font-size: .72rem; color: var(--text-dim); margin-top: .2rem; }
-    .coef-note { font-size: .74rem; color: var(--text-dim); margin-top: 1rem; font-style: italic; }
-
-    /* ── CERTIFICATIONS ───────────────────────────────────── */
-    .cert-card {
-      background: var(--bg); border: 1px solid var(--border); border-radius: 12px;
-      box-shadow: var(--shadow); overflow: hidden; max-width: 720px;
-    }
-    .cert-logo-band {
-      background: var(--blue-lt);
-      border-bottom: 1px solid var(--blue-bd);
-      padding: 1.3rem 2.2rem;
-      display: flex; align-items: center;
-    }
-    .cert-garp-logo {
-      height: 32px; width: auto; display: block;
-      mix-blend-mode: multiply; opacity: .88;
-    }
-    .cert-top {
-      padding: 1.8rem 2.2rem 1.2rem; display: flex; gap: 1.8rem; align-items: flex-start;
-      flex-wrap: wrap;
-    }
-    .cert-title { font-family: 'Playfair Display', serif; font-size: 1.18rem; margin-bottom: .25rem; }
-    .cert-org { font-size: .82rem; color: var(--text-dim); margin-bottom: .8rem; }
-    .cert-quartile {
-      flex: 0 0 100%;
-      font-size: .84rem; color: var(--text-mid);
-      margin: .1rem 0 .8rem;
-      padding-top: .1rem;
-    }
-    .cert-badge-link {
-      display: inline-flex; align-items: center; gap: .35rem;
-      font-size: .78rem; color: var(--blue); text-decoration: none; font-weight: 500;
-    }
-    .cert-badge-link:hover { text-decoration: underline; }
-    .cert-scores {
-      display: grid; grid-template-columns: repeat(2, 1fr);
-      border-top: 1px solid var(--border);
-    }
-    .cert-score-item {
-      padding: 1rem 1.6rem; display: flex; flex-direction: column; gap: .3rem;
-      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
-    }
-    .cert-score-item:nth-child(even) { border-right: none; }
-    .cert-score-item:nth-child(3), .cert-score-item:nth-child(4) { border-bottom: none; }
-    .cert-score-name { font-size: .8rem; color: var(--text-mid); font-weight: 500; }
-    .cert-score-val {
-      font-size: .7rem; font-weight: 600; font-family: 'JetBrains Mono', monospace;
-      color: var(--blue); background: var(--blue-lt);
-      border: 1px solid var(--blue-bd); border-radius: 4px;
-      padding: .12rem .5rem; display: inline-block; align-self: flex-start;
-    }
-
-    /* ── SKILLS ───────────────────────────────────────────── */
-    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.2rem; }
-    .skill-group {
-      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
-      padding: 1.6rem 1.8rem; box-shadow: var(--shadow);
-    }
-    .skill-group-title {
-      font-size: .82rem; font-weight: 600; color: var(--blue);
-      text-transform: uppercase; letter-spacing: .07em; margin-bottom: 1rem;
-    }
-    .skill-tags { display: flex; flex-wrap: wrap; gap: .45rem; }
-    .skill-tag {
-      font-size: .75rem; font-family: 'JetBrains Mono', monospace;
-      color: var(--text-mid); background: var(--bg2);
-      border: 1px solid var(--border); border-radius: 4px; padding: .22rem .6rem;
-    }
-
-    /* ── CONTACT ──────────────────────────────────────────── */
-    .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
-    .contact-text h2 { font-family: 'Playfair Display', serif; font-size: 2.4rem; margin-bottom: .8rem; }
-    .contact-text p { color: var(--text-mid); }
-    .contact-links { display: flex; flex-direction: column; gap: 1rem; }
-    .contact-link {
-      display: flex; align-items: center; gap: 1rem;
-      text-decoration: none; color: var(--text);
-      padding: 1rem 1.3rem;
-      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
-      box-shadow: var(--shadow); transition: all .2s;
-    }
-    .contact-link:hover { border-color: var(--blue-bd); box-shadow: var(--shadow-md); transform: translateX(3px); }
-    .cl-icon {
-      width: 36px; height: 36px; border-radius: 8px;
-      background: var(--blue-lt); border: 1px solid var(--blue-bd);
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
-    .cl-icon svg { width: 16px; height: 16px; color: var(--blue); }
-    .cl-label { font-size: .7rem; color: var(--text-dim); }
-    .cl-value { font-size: .87rem; font-weight: 500; }
-
-    /* ── ART / BEYOND THE RESUME ─────────────────────────── */
-    .art-intro {
-      font-size: .93rem; color: var(--text-mid); max-width: 640px;
-      margin-bottom: 2.8rem; line-height: 1.8;
-    }
-    .art-featured {
-      display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem;
-      margin-bottom: 3rem; align-items: start;
-    }
-    .art-featured-img-wrap {
-      border-radius: 10px; overflow: hidden;
-      box-shadow: var(--shadow-md); background: #f5f0ea;
-    }
-    .art-featured-img { width: 100%; display: block; }
-    .art-featured-title {
-      font-family: 'Playfair Display', serif; font-size: 1.25rem;
-      margin-bottom: .25rem; line-height: 1.35;
-    }
-    .art-featured-medium {
-      font-family: 'JetBrains Mono', monospace; font-size: .7rem;
-      color: var(--blue); letter-spacing: .08em;
-      margin-bottom: 1rem; display: block;
-    }
-    .art-featured-desc {
-      font-size: .9rem; color: var(--text-mid); line-height: 1.8;
-      margin-bottom: 1.2rem;
-    }
-    .art-acc-btn {
-      display: inline-flex; align-items: center; gap: .45rem;
-      background: none; border: 1px solid var(--border); border-radius: 8px;
-      padding: .5rem .95rem; font-size: .8rem; font-weight: 500;
-      color: var(--blue); cursor: pointer;
-      transition: background .2s, border-color .2s;
-    }
-    .art-acc-btn:hover { background: var(--bg2); border-color: var(--blue-bd); }
-    .art-acc-chevron { transition: transform .3s ease; flex-shrink: 0; }
-    .art-acc-body {
-      max-height: 0; overflow: hidden;
-      transition: max-height .4s ease;
-    }
-    .art-acc-body.open { max-height: 700px; }
-    .art-acc-inner {
-      padding: 1.2rem 0 .4rem;
-      display: flex; flex-direction: column; gap: .9rem;
-    }
-    .art-acc-inner p { font-size: .86rem; color: var(--text-mid); line-height: 1.8; }
-    .art-gallery {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem;
-    }
-    .art-item {
-      background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
-      overflow: hidden; box-shadow: var(--shadow);
-      transition: box-shadow .25s, transform .25s;
-    }
-    .art-item:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
-    .art-img-wrap { overflow: hidden; aspect-ratio: 3/4; background: #f5f0ea; cursor: zoom-in; }
-    .art-img-wrap img {
-      width: 100%; height: 100%; object-fit: cover; object-position: center top;
-      display: block; transition: transform .5s ease;
-    }
-    .art-item:hover .art-img-wrap img { transform: scale(1.05); }
-    .art-caption { padding: .7rem .9rem .9rem; }
-    .art-caption-title {
-      font-family: 'Playfair Display', serif; font-size: .9rem;
-      display: block; margin-bottom: .1rem;
-    }
-    .art-caption-medium {
-      font-family: 'JetBrains Mono', monospace; font-size: .62rem;
-      color: var(--blue); letter-spacing: .06em;
-      display: block; margin-bottom: .45rem;
-    }
-    .art-caption-desc { font-size: .78rem; color: var(--text-mid); line-height: 1.65; }
-    /* Lightbox */
-    .lightbox-overlay {
-      position: fixed; inset: 0; z-index: 9999;
-      background: rgba(5,10,20,.88); backdrop-filter: blur(6px);
-      display: flex; align-items: center; justify-content: center;
-      opacity: 0; visibility: hidden;
-      transition: opacity .3s ease, visibility .3s ease;
-      cursor: zoom-out;
-    }
-    .lightbox-overlay.open { opacity: 1; visibility: visible; }
-    .lightbox-img {
-      max-width: 88vw; max-height: 88vh; object-fit: contain;
-      border-radius: 6px; box-shadow: 0 30px 60px rgba(0,0,0,.6);
-      transform: scale(.96); transition: transform .3s ease;
-      pointer-events: none;
-    }
-    .lightbox-overlay.open .lightbox-img { transform: scale(1); }
-    .lightbox-close {
-      position: absolute; top: 1.4rem; right: 1.4rem;
-      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
-      border-radius: 50%; width: 36px; height: 36px;
-      color: #fff; font-size: 1rem; cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
-      transition: background .2s; pointer-events: auto;
-    }
-    .lightbox-close:hover { background: rgba(255,255,255,.22); }
-    .art-featured-img-wrap { cursor: zoom-in; }
-
-    /* ── FOOTER ───────────────────────────────────────────── */
-    footer {
-      background: var(--bg2); border-top: 1px solid var(--border);
-      padding: 1.8rem 4rem;
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: .77rem; color: var(--text-dim);
-    }
-    footer a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
-    footer a:hover { opacity: .75; }
-
-    /* ── INLINE …MORE EXPAND SYSTEM ────────────────────────── */
-    .rm-wrap { position: relative; }
-    .rm-fade { display: none; } /* visible only on mobile via media query */
-
-    /* ── MOBILE NAV ───────────────────────────────────────── */
-    .nav-hamburger { display: none; }
-    .mobile-nav-overlay { display: none; }
-    .mobile-nav-drawer { display: none; }
-
-    /* Mobile indicator — hidden on desktop */
-    .carousel-mobile-indicator { display: none; }
-
-    /* Chart toggle button — hidden on desktop */
-    .chart-toggle-btn { display: none; }
-
-
-    /* Skills collapse button — hidden on desktop */
-    .skills-more-btn { display: none; }
-    /* Mobile-only hero context duplicate: hidden on desktop */
-    .hero-context--mob { display: none; }
-    /* Section toggle buttons: hidden on desktop */
-    .section-toggle-btn { display: none; }
-    /* Contact: section-header hidden on desktop (uses contact-text as title column) */
-    #contact .section-header { display: none; }
-    /* Section hooks: mobile-only preview teaser */
-    .section-hook { display: none; }
-
-    /* ── GLOBAL TAP OPTIMIZATION ─────────────────────────── */
-    /* Remove iOS blue flash — we use :active states instead */
-    * { -webkit-tap-highlight-color: transparent; }
-    /* Eliminate 300ms tap delay on all interactive elements */
-    a, button, [onclick], input[type=range],
-    .art-img-wrap, .rm-fade, .section-header,
-    .timeline-header, .art-featured-img-wrap { touch-action: manipulation; }
-    /* Pointer cursor on all clickable non-button elements */
-    [onclick]:not(button):not(a) { cursor: pointer; }
-
-    /* ── RESPONSIVE ───────────────────────────────────────── */
-    @media (max-width: 1000px) {
-      .hero-inner { padding: 4rem 1.5rem 4rem 2.5rem; margin-right: 0; max-width: 100%; }
-      .hero-right { padding: 4rem 2rem 4rem 1rem; }
-      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .about-photo-wrap { max-width: 320px; }
-      .skills-certs-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
-    }
-    @media (max-width: 750px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { display: none; }
-      section { padding: 5.5rem 1.3rem; }
-      .rc-header { flex-direction: column; }
-      footer { flex-direction: column; gap: .5rem; text-align: center; padding: 1.5rem; }
-
-      /* ── BADGES: hide on mobile ── */
-      .badge-mob-hide { display: none; }
-
-      /* ── HERO: collapse hero-right wrapper on mobile — children become direct flex children ── */
-      .hero-right { display: contents; }
-
-      /* ── HERO: framed photo card + dark content below ── */
-      #hero {
-        min-height: auto;
-        display: flex; flex-direction: column; align-items: stretch;
-        background: #0a0f1e;
-        overflow: visible; /* let card shadow breathe */
-        overflow-x: clip; /* prevent glow blob from causing horizontal scroll */
-      }
-      /* Decorative desktop elements not needed on mobile */
-      .hero-glow, #hero::before { display: none; }
-      /* Photo as a rounded card — full width, flat top (against nav), curved bottom */
-      .hero-bg-photo {
-        position: relative; inset: auto;
-        height: 290px; width: 100%; flex-shrink: 0;
-        transform: none;
-        background-position: left 18%;
-        background-size: cover;
-        border-radius: 0 0 26px 26px;
-        overflow: hidden;
-        box-shadow: 0 10px 40px rgba(10,15,30,.7);
-      }
-      /* Brand-tinted overlay: deep blue at top, clear in middle, dark at bottom */
-      .hero-bg-photo::after {
-        content: '';
-        position: absolute; inset: 0;
-        background: linear-gradient(
-          165deg,
-          rgba(14,28,72,.55) 0%,
-          rgba(10,15,30,.05) 50%,
-          rgba(10,15,30,.6) 100%
-        );
-        pointer-events: none;
-      }
-      /* Content tucks up slightly under the card's rounded edge */
-      .hero-inner {
-        position: relative; z-index: 1;
-        max-width: 100%; margin: -1rem 0 0;
-        padding: 2.4rem 1.1rem 2.5rem;
-        background: #0a0f1e;
-      }
-      .hero-inner::before { display: none; }
-      /* Hero element spacing on mobile */
-      .hero-eyebrow { margin-bottom: 1.1rem; }
-      .hero-inner h1 { margin-bottom: 1.6rem; }
-      .hero-tagline { margin-bottom: 2rem; font-size: .93rem; }
-      .hero-badges { flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
-      .hero-cta { margin-bottom: 0; }
-
-      /* ── HERO: h1 one line + buttons row ── */
-      .hero-inner h1 { font-size: 2.4rem; white-space: nowrap; }
-      .hero-cta { flex-direction: row; }
-      .hero-cta .btn { flex: 1; text-align: center; font-size: .78rem; padding: .72rem .7rem; }
-
-      /* ── HERO: mobile-only SI context block (after photo) ── */
-      .hero-context--desk { display: none !important; }
-      .hero-context--mob {
-        display: inline-flex;
-        margin: 1.4rem 1.1rem 2.5rem;
-        align-self: flex-start;
-      }
-
-      /* ── SECTION COLLAPSIBLES ── */
-      .section-header {
-        position: relative;
-        margin-bottom: 0;
-        padding-bottom: 1.8rem;
-        padding-right: 2.2rem; /* room for chevron */
-        cursor: pointer;
-        border-bottom: 1px solid var(--border);
-        display: flex; flex-direction: column;
-      }
-      .section-header .section-label { margin-bottom: .5rem; }
-      .section-header .section-title { line-height: 1.25; }
-      .section-toggle-btn {
-        display: flex; align-items: center; justify-content: center;
-        position: absolute; top: .2rem; right: 0;
-        background: none; border: none; cursor: pointer;
-        padding: .4rem; color: var(--text-dim);
-      }
-      .section-toggle-btn svg { transition: transform .3s ease; }
-      .section-body {
-        max-height: 0;
-        overflow: hidden;
-        transition: max-height .55s ease;
-      }
-      .section-body.open { max-height: 9999px; padding-top: 3rem; padding-bottom: .5rem; }
-      section.sec-expanded .section-toggle-btn svg { transform: rotate(180deg); }
-
-      /* ── SECTION HOOKS (preview teasers) ── */
-      .section-hook {
-        display: block;
-        font-size: .84rem;
-        color: var(--text-dim);
-        line-height: 1.6;
-        margin: .85rem 0 0;
-        padding-right: 1.8rem; /* don't run under chevron */
-      }
-      section.sec-expanded .section-hook { display: none; }
-
-      /* contact-section: hide its inline title on mobile (we use section-header) */
-      #contact .section-header { display: flex; }
-      #contact .contact-text .contact-mobile-hide { display: none; }
-
-      /* ── FEATURED ART: stack vertically ── */
-      .art-featured {
-        grid-template-columns: 1fr;
-        gap: 1.4rem;
-      }
-      .art-featured-img-wrap { max-height: 280px; overflow: hidden; }
-      .art-featured-img { object-fit: cover; object-position: center top; height: 280px; width: 100%; }
-
-      /* ── HAMBURGER BUTTON ── */
-      .nav-hamburger {
-        display: flex; flex-direction: column; justify-content: center; gap: 5px;
-        background: none; border: none; cursor: pointer; padding: .3rem; z-index: 101;
-      }
-      .nav-hamburger span {
-        display: block; width: 22px; height: 2px;
-        background: var(--text); border-radius: 2px;
-        transition: transform .25s ease, opacity .25s ease;
-      }
-      .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-      .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-      .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-
-      /* ── MOBILE NAV OVERLAY ── */
-      .mobile-nav-overlay {
-        display: block; position: fixed; inset: 0; z-index: 98;
-        background: rgba(0,0,0,.45);
-        opacity: 0; visibility: hidden;
-        transition: opacity .3s, visibility .3s;
-      }
-      .mobile-nav-overlay.open { opacity: 1; visibility: visible; }
-
-      /* ── MOBILE NAV DRAWER ── */
-      .mobile-nav-drawer {
-        display: flex; position: fixed;
-        top: 0; right: 0; bottom: 0; width: 68%; max-width: 260px;
-        z-index: 99; background: var(--bg);
-        border-left: 1px solid var(--border);
-        box-shadow: -4px 0 24px rgba(0,0,0,.12);
-        flex-direction: column; padding: 5.5rem 2rem 2rem;
-        transform: translateX(100%);
-        transition: transform .3s ease;
-      }
-      .mobile-nav-drawer.open { transform: translateX(0); }
-      .mobile-nav-drawer ul { list-style: none; display: flex; flex-direction: column; gap: 0; }
-      .mobile-nav-drawer li { border-bottom: 1px solid var(--border); }
-      .mobile-nav-drawer a {
-        display: block; padding: 1rem .25rem;
-        font-size: 1rem; font-weight: 500; color: var(--text);
-        text-decoration: none; letter-spacing: .01em;
-        transition: color .2s;
-      }
-      .mobile-nav-drawer a:hover { color: var(--blue); }
-
-      /* ── ABOUT: hide headshot, let text fill full width ── */
-      .about-photo-wrap { display: none; }
-      .about-grid { grid-template-columns: 1fr !important; }
-
-      /* ── ART: 2-column grid ── */
-      .art-gallery { grid-template-columns: repeat(2, 1fr); gap: .85rem; }
-
-      /* ── ART gallery: hide long captions, keep title + medium ── */
-      .art-caption-desc { display: none; }
-      .art-caption { padding: .55rem .7rem .65rem; }
-      .art-caption-title { font-size: .82rem; }
-      .art-caption-medium { font-size: .58rem; margin-bottom: 0; }
-
-
-      /* ── SKILLS COLLAPSE ── */
-      .skills-collapse-wrap {
-        max-height: 7.5rem;
-        overflow: hidden;
-        position: relative;
-        transition: max-height .4s ease;
-      }
-      .skills-collapse-wrap::after {
-        content: '';
-        position: absolute; bottom: 0; left: 0; right: 0; height: 3rem;
-        background: linear-gradient(transparent, var(--bg2));
-        pointer-events: none;
-        transition: opacity .3s;
-      }
-      .skills-collapse-wrap.expanded { max-height: 80rem; }
-      .skills-collapse-wrap.expanded::after { opacity: 0; }
-      .skills-more-btn {
-        display: block; width: 100%;
-        font-family: 'JetBrains Mono', monospace; font-size: .72rem;
-        letter-spacing: .05em; color: var(--blue);
-        background: var(--blue-lt); border: 1px solid var(--blue-bd);
-        border-radius: 8px; padding: .65rem 1rem;
-        cursor: pointer; text-align: center; margin-top: .5rem;
-      }
-
-      /* ── CAROUSEL: hide tab list, show single indicator ── */
-      .carousel-tab-list { display: none; }
-      .carousel-mobile-indicator {
-        display: flex; flex-direction: column; align-items: center; justify-content: center;
-        flex: 1; padding: .5rem .8rem; gap: .15rem;
-        background: var(--blue-lt); border: 1px solid var(--blue-bd);
-        border-radius: 8px; text-align: center;
-      }
-      .cmi-tag {
-        font-family: 'JetBrains Mono', monospace; font-size: .58rem;
-        letter-spacing: .1em; color: var(--blue); text-transform: uppercase;
-      }
-      .cmi-title { font-size: .8rem; font-weight: 600; color: var(--blue); line-height: 1.2; }
-      .cmi-counter {
-        font-family: 'JetBrains Mono', monospace; font-size: .58rem;
-        color: var(--text-dim); margin-top: .1rem;
-      }
-      .carousel-tab-arr { width: 42px; height: 42px; border-radius: 8px; }
-
-      /* ── INLINE …MORE EXPAND SYSTEM ── */
-      .rm-wrap.rm-clamped {
-        max-height: var(--rm-h, 5.6em);
-        overflow: hidden;
-      }
-      /* Horizontal fade: covers the last line's end and places …more inline */
-      .rm-wrap.rm-clamped .rm-fade {
-        display: flex;
-        align-items: center;    /* vertically sit on the text baseline */
-        justify-content: flex-end;
-        position: absolute;
-        bottom: 0; left: 0; right: 0;
-        height: 1.75em;         /* ~one line height */
-        background: linear-gradient(to right, transparent 0%, rgba(255,255,255,.97) 42%);
-        cursor: pointer;
-      }
-      .section-even .rm-wrap.rm-clamped .rm-fade {
-        background: linear-gradient(to right, transparent 0%, rgba(248,250,252,.97) 42%);
-      }
-      /* Plain grey text — looks like it continues inline from the sentence */
-      .rm-fade span {
-        color: var(--text-dim);
-        line-height: 1;
-        cursor: pointer;
-      }
-
-      /* ── CHART SECTION COLLAPSE ── */
-      .chart-toggle-btn {
-        display: block; width: 100%;
-        font-family: 'JetBrains Mono', monospace; font-size: .72rem;
-        letter-spacing: .05em; color: var(--blue);
-        background: var(--blue-lt); border: 1px solid var(--blue-bd);
-        border-radius: 8px; padding: .65rem 1rem;
-        cursor: pointer; text-align: center;
-        margin: .5rem 0;
-      }
-      .eep-chart-section {
-        max-height: 0; overflow: hidden; padding: 0 !important;
-        border-top: none !important;
-        transition: max-height .45s ease, padding .3s ease;
-      }
-      .eep-chart-section.chart-open {
-        max-height: 1400px;
-        padding: 1.5rem 1.2rem !important;
-        border-top: 1px solid var(--border) !important;
-      }
-
-      /* ── GENERAL MOBILE BREATHING ROOM ── */
-      /* Dividers get a bit more visual weight */
-      .divider { height: 2px; background: var(--border); }
-
-      /* Timeline: more gap between entries */
-      .timeline { gap: 1.4rem; }
-      .timeline-header { padding: 1rem 1rem 1rem .9rem; }
-      /* Timeline body: taller max-height so button content never clips */
-      .timeline-item.open .timeline-body { max-height: 700px; }
-      /* rc-links inside timeline accordions stay as plain inline links —
-         not the full-width button treatment used in research cards */
-      .timeline-body .rc-link {
-        display: inline-flex !important; width: auto !important;
-        background: none !important; border: none !important;
-        border-bottom: 1px solid var(--blue-bd) !important;
-        border-radius: 0 !important; padding: 0 !important;
-        min-height: 0 !important; margin-top: .7rem; font-size: .79rem;
-        justify-content: flex-start !important;
-      }
-      .timeline-body .rc-link:active {
-        opacity: .65 !important; background: none !important;
-        border-bottom-color: var(--blue) !important;
-      }
-
-      /* About exp header: more vertical space */
-      .about-exp-header { margin: 3rem 0 2rem; }
-
-      /* Research: more space between description groups */
-      .rc-desc-group { margin-bottom: .6rem; }
-
-      /* Contact links: more padding */
-      .contact-link { padding: 1.1rem .8rem; gap: 1rem; }
-
-      /* Art gallery: a little more gap */
-      .art-gallery { gap: 1rem; }
-
-      /* Cert card logo band: tighter on mobile */
-      .cert-logo-band { padding: 1rem 1.4rem; }
-      .cert-garp-logo { height: 26px; }
-      .cert-top { padding: 1.4rem 1.4rem 1rem; }
-
-      /* ── MOBILE: TOUCH TARGETS (minimum 44 × 44 px) ──────── */
-
-      /* Hero CTA buttons */
-      .hero-cta .btn { min-height: 44px; padding: .9rem .7rem; font-size: .78rem; }
-
-      /* Section collapse chevron */
-      .section-toggle-btn {
-        width: 44px; height: 44px; padding: 0;
-        top: 0; right: -2px;
-        display: flex; align-items: center; justify-content: center;
-      }
-
-      /* Research carousel arrows */
-      .carousel-tab-arr { width: 44px; height: 44px; }
-
-      /* Chart toggle / skills expand */
-      .chart-toggle-btn { min-height: 44px; padding: .75rem 1rem; }
-      .skills-more-btn  { min-height: 44px; padding: .75rem 1rem; }
-
-      /* Art "Read the explanation" accordion button: full-width, centred */
-      .art-acc-btn {
-        min-height: 44px; width: 100%;
-        justify-content: center; padding: .65rem 1.2rem;
-        font-size: .84rem;
-      }
-
-      /* Lightbox close — bigger, easier to hit */
-      .lightbox-close { width: 48px; height: 48px; top: 1rem; right: 1rem; font-size: 1.1rem; }
-
-      /* Timeline accordion rows */
-      .timeline-header { min-height: 56px; }
-
-      /* ── INLINE LINKS → FULL-WIDTH BUTTON TREATMENT ──────── */
-
-      /* Research paper / SI program links */
-      .rc-link {
-        display: flex; width: 100%;
-        justify-content: center; align-items: center;
-        background: var(--blue-lt); border: 1px solid var(--blue-bd) !important;
-        border-radius: 8px; padding: .75rem 1rem;
-        font-size: .84rem; font-weight: 500;
-        min-height: 44px; margin-top: .7rem;
-        border-bottom: none !important; text-decoration: none;
-      }
-      /* Art explanation PDF link (inside accordion) */
-      .art-acc-inner .rc-link { margin-top: .6rem; }
-
-      /* GARP "View Digital Badge" link */
-      .cert-badge-link {
-        display: flex; width: 100%;
-        justify-content: center; align-items: center;
-        background: var(--blue-lt); border: 1px solid var(--blue-bd);
-        border-radius: 8px; padding: .75rem 1rem;
-        font-size: .84rem; min-height: 44px; margin-top: .55rem;
-      }
-
-      /* ── CHART TABS: FULL-WIDTH SEGMENTED CONTROL ────────── */
-      .chart-header { flex-direction: column; align-items: stretch; gap: .55rem; }
-      .chart-tabs { display: flex; width: 100%; border-radius: 8px; }
-      .chart-tab {
-        flex: 1; padding: .7rem .3rem;
-        font-size: .69rem; min-height: 44px;
-        white-space: nowrap;
-      }
-
-      /* ── SENSITIVITY SLIDER: FULL-WIDTH, LARGER THUMB ────── */
-      .sens-controls { flex-direction: column; align-items: stretch; gap: .9rem; }
-      input[type=range] { width: 100%; height: 36px; }
-      input[type=range]::-webkit-slider-thumb { width: 26px; height: 26px; }
-      input[type=range]::-moz-range-thumb { width: 26px; height: 26px; border-radius: 50%; background: var(--blue); cursor: pointer; border: none; }
-      .sens-result { flex-direction: column; gap: .8rem; }
-      .sens-card { min-width: 0; }
-
-      /* …more active tap feedback */
-      .rm-fade:active span { color: var(--blue); }
-
-      /* ── TAP / ACTIVE FEEDBACK (replaces hover on touch) ─── */
-      .btn:active                       { opacity: .78; transform: scale(.97); transition: opacity .1s, transform .1s; }
-      .contact-link:active              { opacity: .82; background: var(--bg3); }
-      .timeline-header:active           { background: var(--bg3) !important; }
-      .carousel-tab-arr:active          { background: var(--bg3); border-color: var(--blue-bd); color: var(--blue); }
-      .chart-toggle-btn:active,
-      .skills-more-btn:active           { background: #dbeafe; border-color: var(--blue); }
-      .art-acc-btn:active               { background: var(--bg2); border-color: var(--blue-bd); }
-      .section-header:active            { background: rgba(15,23,42,.03); }
-      .rm-fade:active span              { background: var(--blue-lt); border-color: var(--blue-bd); color: var(--blue); }
-      .rc-link:active,
-      .cert-badge-link:active           { background: #dbeafe; border-color: var(--blue); }
-      .art-img-wrap:active img          { opacity: .85; transition: opacity .1s; }
-      .art-featured-img-wrap:active img { opacity: .85; transition: opacity .1s; }
-      .mobile-nav-drawer a:active       { color: var(--blue); background: var(--blue-lt); border-radius: 4px; padding-left: .5rem; }
-      .hero-context--mob a:active       { opacity: .72; }
-      .hero-context--mob                { transition: opacity .15s; }
-    }
-  </style>
+  <link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav>
-  <a class="nav-logo" href="#hero">Jacob Waldo</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#skills">Toolkit</a></li>
-    <li><a href="#art">Art</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-  <button class="nav-hamburger" id="navHamburger" onclick="toggleMobileNav()" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<header class="top wrap">
+  <a class="name" href="#main">Jake Waldo</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#art">Art</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-<!-- Mobile nav drawer -->
-<div class="mobile-nav-overlay" id="mobileNavOverlay" onclick="closeMobileNav()"></div>
-<div class="mobile-nav-drawer" id="mobileNavDrawer">
-  <ul>
-    <li><a href="#about"    onclick="closeMobileNavAndExpand('about')">About</a></li>
-    <li><a href="#research" onclick="closeMobileNavAndExpand('research')">Research</a></li>
-    <li><a href="#skills"   onclick="closeMobileNavAndExpand('skills')">Toolkit</a></li>
-    <li><a href="#art"      onclick="closeMobileNavAndExpand('art')">Art</a></li>
-    <li><a href="#contact"  onclick="closeMobileNavAndExpand('contact')">Contact</a></li>
-  </ul>
-</div>
-
-<!-- HERO -->
-<main>
-<section id="hero">
-  <!-- Animated atmosphere glow -->
-  <div class="hero-glow"></div>
-
-  <!-- LEFT: text content -->
-  <div class="hero-inner">
-    <p class="hero-eyebrow">// Economics · Data Science · Finance</p>
-    <h1>Jacob <em>Waldo</em></h1>
-    <p class="hero-tagline">
-      Incoming <strong style="color:#fff;font-weight:600;">Risk Analyst at Goldman Sachs</strong> — returning Feb 2027 after a summer in AWM Market Risk ·
-      USC · FRM Part I — passed, top quartile across all four domains.
-    </p>
-    <div class="hero-badges">
-      <span class="badge blue"><span class="dot"></span>Goldman Sachs — Risk Analyst · Feb 2027</span>
-      <span class="badge badge-mob-hide"><span class="dot"></span>USC GPA 3.97 / 4.0</span>
-      <span class="badge"><span class="dot"></span>FRM® Part I — Passed</span>
-      <span class="badge badge-mob-hide"><span class="dot"></span>Los Angeles, CA</span>
+<main id="main">
+  <section class="hero wrap">
+    <h1>Jake Waldo <a href="#work">measures market risk</a>, <a href="#experience">teaches statistics</a> and <a href="#art">draws skeletons</a>.</h1>
+    <div class="intro">
+      <p>I’m joining Goldman Sachs in Dallas as a Risk Analyst in February 2027, after a summer on its market risk team.</p>
+      <p class="actions">
+        <a class="button" href="Jacob_waldo_resume.pdf">Read my résumé</a>
+        <a href="mailto:jake.l.waldo@gmail.com">Email me</a>
+      </p>
     </div>
-    <div class="hero-cta">
-      <a href="Jacob_waldo_resume.pdf" class="btn btn-primary" target="_blank">View Résumé</a>
-      <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    <div class="stage">
+      <img class="teach" src="teaching.webp" width="1600" height="868" fetchpriority="high" alt="Jake at a blackboard covered in statistics, pointing to a confidence interval for variance">
+      <svg class="risk" viewBox="0 0 364 20" preserveAspectRatio="none" aria-hidden="true"><use href="#band"/></svg>
+      <img class="draw" src="anxiety-800.webp" width="800" height="1207" alt="">
     </div>
+  </section>
+
+  <section class="about wrap" aria-labelledby="about-h">
+    <img src="headshot-600.webp" width="600" height="899" loading="lazy" alt="Portrait of Jake Waldo">
+    <div>
+      <h2 id="about-h">I’m bad at memorizing and good at working out why.</h2>
+      <p>I look up syntax, and I struggle with state capitals. What I do well is follow the logic behind a thing. That is what keeps pulling me toward probability, risk, macro trends and finding a cleaner way to run a computation.</p>
+      <p>I studied economics and data science at the University of Southern California. I like meeting people who enjoy a hard problem.</p>
+    </div>
+  </section>
+
+  <div id="work">
+  <section class="paper wrap" aria-labelledby="eep-h">
+    <div class="lede">
+      <h2 id="eep-h">What is the right to exercise early worth?</h2>
+      <div>
+        <p>An American put can be exercised on any day before it expires. That right has a value, but no exchange quotes it. We used put-call parity to find the highest and lowest it could be each day, then ran 1,000 simulations between those limits.</p>
+        <p class="note">I led this 2025 paper, written with Siddharth Papani and Alex Xie at USC.</p>
+        <p><a href="EEP_Det_Paper.pdf">Read the full paper (PDF)</a></p>
+      </div>
+    </div>
+
+    <figure class="chart">
+      <figcaption>
+        <strong>The premium lies somewhere in the shaded band</strong>
+        <span>Dollars per share. SPY put, $560 strike, expiring June 20, 2025.</span>
+      </figcaption>
+      <div class="plot">
+        <svg viewBox="0 0 364 20" preserveAspectRatio="none" role="img" aria-label="The band runs from about $4.86 to $14.81 in April 2024. It narrows to between $0 and $1.82 by April 2025, with a jump in late July and August 2024.">
+          <g id="band" transform="matrix(1 0 0 -1 0 20)">
+            <polygon class="max" points="0,0 0,14.81 1,18.41 2,11.13 3,14.82 6,14.06 7,17.03 8,16.39 9,15.99 15,13.51 16,12.3 17,13.04 20,12.8 21,11.88 22,12.03 27,11.17 28,10.68 29,11.14 30,11.39 31,10.97 35,10.79 36,12.02 37,12.84 38,11.02 41,10.84 42,10.76 44,9.81 45,9.69 48,9.6 50,8.84 51,9.46 52,9.68 55,8.45 56,9.82 58,8.81 64,7.26 69,6.32 70,7.13 71,6.18 73,6.57 76,5.93 77,5.86 78,6.5 79,6.02 80,6.39 83,6.57 84,6.72 85,6.46 86,6.55 87,7.51 90,6.57 91,7.28 92,7.17 93,7.68 94,7.45 97,7.27 98,12.77 100,10.46 101,11.55 104,10.9 105,12.54 106,12.64 108,10.65 118,7.73 120,7.32 121,6.94 122,7.37 125,7.65 126,6.88 127,8.69 129,7.44 133,7.39 134,8.63 135,7.93 136,9.8 140,7.9 141,7.68 142,8.03 143,7.32 146,7.3 147,7.26 149,6.76 156,4.67 157,4.49 160,4.88 163,3.99 164,4 167,3.82 169,3.68 170,3.45 171,3.92 175,3.54 178,3.13 182,3.34 183,2.78 185,3.96 189,2.62 190,3.99 196,2.9 197,2.69 198,2.49 199,2.33 205,2.8 209,1.25 211,2 212,2.15 217,2.3 218,2.57 223,2 224,2.27 225,2.96 226,2.89 232,2.35 233,2.61 237,2.33 239,3.88 255,1.35 259,0.88 260,1.99 262,1.25 268,1.86 273,2.06 274,2.16 275,2.82 276,2.81 281,5.88 287,5.5 294,2.4 295,2.32 296,2.86 297,2.63 301,2.62 302,3.1 303,3.08 310,0.77 311,1.94 316,1.9 318,1.7 321,1.65 323,2.38 325,3.16 328,2.18 330,1.5 331,2.01 339,1.72 342,1.67 345,1.48 346,4.11 350,4.96 363,2.78 364,1.82 364,0"/>
+            <polygon class="min" points="0,0 0,4.86 1,6.26 2,0.5 3,5.09 6,4.69 7,5.08 8,6.4 9,6.13 15,4.26 16,3.39 17,3.54 20,3.57 21,3.04 22,2.91 27,1.66 28,1.3 29,1.19 30,2.08 31,1.57 35,1.39 36,2.44 37,3.03 38,1.49 41,1.41 42,1.34 44,1.45 45,1.34 48,1.22 50,0.05 51,0 52,0.58 55,0 56,0 58,0 64,0 69,0 70,0 71,0 73,0 76,0 77,0 78,0 79,0 80,0 83,0 84,0 85,0 86,0 87,0 90,0 91,0 92,0 93,0 94,0 97,0 98,0 100,1.45 101,0.83 104,1.19 105,1.52 106,1.31 108,1.04 118,0.04 120,0 121,0 122,0 125,0.19 126,0 127,0 129,0.07 133,0.05 134,1.16 135,0 136,1.34 140,0.37 141,0.02 142,0.51 143,0 146,0 147,0 149,0 156,0 157,0 160,0 163,0 164,0 167,0 169,0 170,0 171,0 175,0 178,0 182,0 183,0 185,0 189,0 190,0 196,0 197,0 198,0 199,0 205,0 209,0 211,0 212,0 217,0 218,0 223,0 224,0 225,0 226,0 232,0 233,0 237,0 239,0 255,0 259,0 260,0 262,0 268,0 273,0 274,0 275,0 276,0 281,0 287,0 294,0 295,0 296,0 297,0 301,0 302,0 303,0 310,0 311,0 316,0 318,0 321,0 323,0 325,0 328,0 330,0 331,0 339,0 342,0 345,0 346,0 350,0 363,0 364,0 364,0"/>
+          </g>
+        </svg>
+        <ol class="y" aria-hidden="true"><li>$20</li><li>$15</li><li>$10</li><li>$5</li><li>$0</li></ol>
+        <ol class="x" aria-hidden="true"><li>Jul 2024</li><li>Oct</li><li>Jan 2025</li><li>Apr</li></ol>
+        <p class="mark" aria-hidden="true">Volatility jumps,<br>and so does the ceiling</p>
+        <div class="cursor" hidden></div>
+      </div>
+      <div class="scrub" hidden>
+        <label for="day">Pick a trading day</label>
+        <input id="day" type="range" min="0" max="364" value="0">
+        <output for="day" id="dayOut"></output>
+      </div>
+      <p class="note">150 trading days, April 2024 to April 2025. Limits calculated from Bloomberg Terminal closing prices, dividends and bid-ask spreads.</p>
+    </figure>
+
+    <div class="findings">
+      <div>
+        <h3>More time raises the premium</h3>
+        <p><b>+143%</b> for each extra month to expiry</p>
+      </div>
+      <div>
+        <h3>So does more volatility</h3>
+        <p><b id="ivOut">+34%</b> for <span id="ivLabel">1 point more</span> implied volatility</p>
+        <div class="iv" hidden>
+          <label for="iv">Change in implied volatility, in points</label>
+          <input id="iv" type="range" min="-5" max="5" value="1">
+        </div>
+      </div>
+      <p class="note">Both effects are significant at p&nbsp;&lt;&nbsp;0.001. In 95% of simulations the coefficient on time fell between 10.22 and 11.00, and the one on volatility between 0.264 and 0.331. This is one option chain, so the method travels better than the numbers.</p>
+    </div>
+  </section>
+
+  <section class="fed wrap" aria-labelledby="fed-h">
+    <img src="fed_challenge.webp" width="1200" height="664" loading="lazy" alt="Title slide: FOMC Meeting, October 2025. Navigating Monetary Policy with No Risk-Free Path">
+    <div>
+      <h2 id="fed-h">Arguing for a rate hold</h2>
+      <p>In the College Fed Challenge, student teams act as the Federal Open Market Committee and defend a rate decision to Federal Reserve economists. I was an analyst on USC’s five-person team in October 2025.</p>
+      <p>We argued to hold at 4.00–4.25%. Inflation was well above target, and the job market was cooling slowly.</p>
+      <dl>
+        <div><dt>Core CPI</dt><dd>2.9%</dd></div>
+        <div><dt>Core PCE</dt><dd>3.1%</dd></div>
+        <div><dt>Producer prices</dt><dd>4.6%</dd></div>
+        <div><dt>One-year expected inflation</dt><dd>3.4%</dd></div>
+        <div><dt>Unemployed people per job opening</dt><dd>1.0</dd></div>
+      </dl>
+      <p class="note">Figures as presented in October 2025.</p>
+    </div>
+  </section>
+
+  <section class="llm wrap" aria-labelledby="llm-h">
+    <div class="lede">
+      <h2 id="llm-h">Do language models take sides?</h2>
+      <div>
+        <p>As a research assistant to Dr. James Alcala at USC, I studied how viewpoint, sentiment and context shift between GPT-5, GPT-5 Nano, Gemini and models run through Ollama.</p>
+        <p>I also built a LangGraph pipeline that summarizes a long document in parts, then lets each part’s summary refine the others.</p>
+      </div>
+    </div>
+    <div class="bars">
+      <h3>Time to review a 40-page document</h3>
+      <p><span>By hand</span><i></i><b>About 1 hour</b></p>
+      <p><span>With the pipeline</span><i></i><b>Under 5 minutes</b></p>
+    </div>
+  </section>
   </div>
 
-  <!-- RIGHT: teaching photo + SI context (desktop grid cell; display:contents on mobile) -->
-  <div class="hero-right">
-    <div class="hero-bg-photo"></div>
-    <!-- SI context below photo — desktop only -->
-    <div class="hero-context hero-context--desk">
-      <div class="hero-context-bar"></div>
-      <a href="https://dornsife.usc.edu/next-gen-science/supplemental-instruction/" target="_blank" class="hero-context-text" style="text-decoration:none;color:inherit;display:block;">
-        <span class="hero-context-top" style="display:flex;align-items:center;gap:.4rem;">
-          Supplemental Instruction Leader · USC Dornsife
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="11" height="11" style="opacity:.55;flex-shrink:0;"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-        </span>
-        <span class="hero-context-bottom">ECON 317: Statistics for Economists &nbsp;·&nbsp; ~100 students / semester</span>
-      </a>
+  <section class="jobs wrap" id="experience" aria-labelledby="exp-h">
+    <h2 id="exp-h">Experience</h2>
+    <article>
+      <p class="when">From Feb 2027</p>
+      <div>
+        <h3>Risk Analyst, Goldman Sachs</h3>
+        <p>Returning full time to the Dallas office.</p>
+      </div>
+    </article>
+    <article>
+      <p class="when">Jun – Aug 2026</p>
+      <div>
+        <h3>Summer Market Risk Analyst, Goldman Sachs</h3>
+        <p>Asset &amp; Wealth Management, Dallas</p>
+        <ul>
+          <li>Built an app that joins three risk systems into one account-level view of exposure and sensitivities. The whole team adopted it, and it saves each analyst about four hours a week.</li>
+          <li>Automated the daily key risk indicators and heat map. Added a real estate indicator, built from a weighted basket of REITs and mortgage REITs and lagged to match how slowly private values move.</li>
+          <li>Briefed the Chief Market Risk Officer three times and represented the division on the weekly Firmwide Risk Committee call.</li>
+        </ul>
+      </div>
+    </article>
+    <article>
+      <p class="when">Since Aug 2025</p>
+      <div>
+        <h3>Supplemental Instruction Leader, USC Dornsife</h3>
+        <p>ECON 317, Statistics for Economists</p>
+        <ul>
+          <li>Teach three sessions a week for about 100 undergraduates, and write the notes, problem sets and exam reviews.</li>
+          <li>One of two <a href="https://dornsife.usc.edu/next-gen-science/supplemental-instruction/">Supplemental Instruction</a> Leaders in the economics department.</li>
+        </ul>
+      </div>
+    </article>
+    <article>
+      <p class="when">Jun 2025 – Jan 2026</p>
+      <div>
+        <h3>Undergraduate Research Assistant, USC</h3>
+        <p>Language model bias, with Dr. James Alcala. <a href="#llm-h">See the project</a></p>
+      </div>
+    </article>
+    <article>
+      <p class="when">Jun – Aug 2024</p>
+      <div>
+        <h3>Manager on Duty, Palo Alto Swim and Sport</h3>
+        <p>Ran scheduling and safety for 15 to 20 staff and up to 500 visitors a day.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="creds wrap" aria-labelledby="cred-h">
+    <h2 id="cred-h">Training</h2>
+    <div class="frm">
+      <h3>Passed FRM® Part&nbsp;I, scoring in the top quartile in all four areas</h3>
+      <ul>
+        <li>Foundations of Risk Management</li>
+        <li>Quantitative Analysis</li>
+        <li>Financial Markets and Products</li>
+        <li>Valuation and Risk Models</li>
+      </ul>
+      <p>Global Association of Risk Professionals, August 2025. <a href="https://my.garp.org/DigitalBadgeFRMI?id=003Po00000knEdgIAE">Verify the badge</a></p>
     </div>
-  </div>
-
-  <!-- Mobile-only SI context (sits below photo in mobile flex flow) -->
-  <div class="hero-context hero-context--mob">
-    <div class="hero-context-bar"></div>
-    <a href="https://dornsife.usc.edu/next-gen-science/supplemental-instruction/" target="_blank" class="hero-context-text" style="text-decoration:none;color:inherit;display:block;">
-      <span class="hero-context-top" style="display:flex;align-items:center;gap:.4rem;">
-        Supplemental Instruction Leader
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="11" height="11" style="opacity:.55;flex-shrink:0;"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-      </span>
-      <span class="hero-context-bottom">USC · ECON 317: Statistics for Economists</span>
-    </a>
-  </div>
-</section>
-
-<!-- ABOUT + EXPERIENCE -->
-<section id="about">
-  <div class="container">
-    <div class="section-header" onclick="toggleSection('about')">
-      <p class="section-label">01 / About</p>
-      <h2 class="section-title">Background</h2>
-      <div class="section-line"></div>
-      <button class="section-toggle-btn" aria-label="Toggle section">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
+    <div>
+      <h3>University of Southern California</h3>
+      <p>B.S. Economics and Data Science, Aug 2024 – Dec 2026. GPA 3.97.</p>
+      <p>Transferred from Chapman University, where I studied computer science and economics. GPA 4.0.</p>
     </div>
-    <p class="section-hook">Returning to Goldman Sachs as a Risk Analyst (Feb 2027) · AWM Market Risk, Summer 2026 · SI Leader for ~100 students · FRM Part I, top quartile.</p>
-    <div class="section-body" id="about-body">
-    <div class="about-grid">
-      <!-- LEFT: Photo -->
-      <div class="about-photo-wrap">
-        <img src="headshot.webp" alt="Jacob Waldo" class="about-photo" loading="lazy" width="900" height="1349" />
-      </div>
-      <!-- RIGHT: Text + Education -->
-      <div class="about-right">
-        <div class="about-text">
-          <p>Senior at <strong>USC</strong>, majoring in Economics & Data Science.</p>
-          <div class="rm-wrap rm-clamped" style="--rm-h:4.8em">
-            <p style="margin:0">I've never been great at memorization — I look up syntax, I struggle with state capitals, biology was never my thing. What I do well is understanding the logic behind things. That's what keeps pulling me toward analytical problems: macro trends, probability, risk, and finding the cleaner way to run a computation.</p>
-            <p style="margin:.8em 0 0">I'm always looking to grow, and I enjoy connecting with people who share that same problem-solving mindset.</p>
-            <div class="rm-fade" onclick="rmExpand(this)"><span>…more</span></div>
-          </div>
-        </div>
-        <div class="about-edu">
-          <div class="edu-card">
-            <div class="edu-school-row">
-              <img src="TheSeal_Reg_0921.webp" class="edu-seal" alt="USC seal" loading="lazy" width="1000" height="1027" />
-              <div class="edu-school">University of Southern California</div>
-            </div>
-            <div class="edu-degree">B.S. Economics & Data Science</div>
-            <div class="edu-detail">Los Angeles, CA · Aug 2024 – Dec 2026</div>
-            <span class="edu-gpa">GPA 3.97 / 4.0</span>
-          </div>
-          <p class="edu-prev">Previously · Chapman University · B.S. Computer Science & B.A. Economics · 4.0 GPA · transferred 2024</p>
-        </div>
-      </div>
+    <div>
+      <h3>Tools I use</h3>
+      <p>Python (NumPy, Pandas, Matplotlib, CuPy), SQL, C++, Stata, Excel, Git, LangGraph and Bloomberg Terminal.</p>
+      <p>Monte Carlo simulation, derivatives valuation, fixed income, econometrics and time series.</p>
     </div>
+  </section>
 
-    <!-- EXPERIENCE (merged) -->
-    <div class="about-exp-header">
-      <span class="about-exp-label">// Experience</span>
-      <div class="about-exp-line"></div>
+  <section class="art" id="art" aria-labelledby="art-h">
+    <div class="wrap">
+      <div class="feature">
+        <a class="zoom" href="anxiety.webp"><img src="anxiety-800.webp" width="800" height="1207" loading="lazy" alt="Ink drawing of a skeleton on coffee-stained paper. Vines wrap its brain and chest, its heart sits outside the ribs, and magenta blocks cover parts of it"></a>
+        <div>
+          <h2 id="art-h">Drawing what stress does to a body</h2>
+          <p>Most pictures of anxiety show how it feels. I wanted to show what is happening inside: the stress hormones, the wear they cause, and how medication restores some order but not all of it.</p>
+          <p class="note"><cite>The Body’s Response to Chronic Anxiety and Stress</cite>, 2025. Ink, coffee wash and acrylic marker on paper.</p>
+          <details>
+            <summary>What the symbols mean</summary>
+            <p><strong>Vines on the brain and chest</strong> stand for neural atrophy and lost muscle protein, both signs of long-term stress.</p>
+            <p><strong>Coffee stains</strong> stand for bone loss and for late nights.</p>
+            <p><strong>Scribbles</strong> are the feedback loop. Stress releases cortisol, resistance builds, and the body needs still more.</p>
+            <p><strong>The heart outside the ribs</strong> is a panic attack. The vines at the throat are the shortness of breath.</p>
+            <p><strong>Magenta blocks</strong> are SSRIs such as escitalopram. They are the only orderly shapes here, and the chaos continues around them.</p>
+          </details>
+          <p><a href="art_piece.pdf">Read the full explanation (PDF, 8&nbsp;MB)</a></p>
+        </div>
+      </div>
+      <ul class="gallery">
+        <li><a class="zoom" href="perfectionism.webp"><img src="perfectionism.webp" width="1200" height="916" loading="lazy" alt="Graphite drawing of a hooded figure whose writing hand hangs from strings above a thick notebook"></a>
+          <h3>Perfectionism</h3><p>Graphite on paper. Hands stopped before the first mark.</p></li>
+        <li><a class="zoom" href="stress.webp"><img src="stress-600.webp" width="600" height="752" loading="lazy" alt="Ink drawing of a shouting man with many arms, surrounded by toppling filing cabinets"></a>
+          <h3>Overworked</h3><p>Ink on paper. Drowning in it, and still reaching for more.</p></li>
+        <li><a class="zoom" href="expectations.webp"><img src="expectations.webp" width="895" height="1200" loading="lazy" alt="Drawing of a grey skeleton held on strings by two hands painted in color"></a>
+          <h3>Puppeteer</h3><p>Graphite and acrylic on paper. The skeleton has no say.</p></li>
+        <li><a class="zoom" href="better_future.webp"><img src="better_future.webp" width="961" height="1200" loading="lazy" alt="Oil painting of three flower-covered hands lifting a lower hand by green vines as its fingers peel away"></a>
+          <h3>Expectations</h3><p>Oil on canvas. Good intentions that unravel the hand they lift.</p></li>
+      </ul>
     </div>
-    <div class="timeline">
+  </section>
 
-      <div class="timeline-item" id="exp-gs-ft">
-        <div class="timeline-header" onclick="toggleExp('exp-gs-ft')">
-          <div class="timeline-header-left">
-            <p class="timeline-date">Incoming · Feb 2027</p>
-            <h3 class="timeline-role">Risk Analyst</h3>
-            <p class="timeline-org">Goldman Sachs · Dallas, TX</p>
-          </div>
-          <svg class="timeline-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="timeline-body">
-          <div class="timeline-body-inner">
-            <ul class="timeline-bullets">
-              <li>Accepted an offer to <strong>return to Goldman Sachs full-time</strong> as a Risk Analyst in the Dallas office.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item" id="exp-gs">
-        <div class="timeline-header" onclick="toggleExp('exp-gs')">
-          <div class="timeline-header-left">
-            <p class="timeline-date">Jun 2026 – Aug 2026</p>
-            <h3 class="timeline-role">AWM Summer Market Risk Analyst</h3>
-            <p class="timeline-org">Goldman Sachs · Asset & Wealth Management · Dallas, TX</p>
-          </div>
-          <svg class="timeline-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="timeline-body">
-          <div class="timeline-body-inner">
-            <ul class="timeline-bullets">
-              <li>Briefed the <strong>Chief Market Risk Officer</strong> three times and represented AWM on the weekly Firmwide Risk Committee call, summarizing divisional risk changes for senior stakeholders.</li>
-              <li>Created an application consolidating <strong>three risk systems</strong> into an account-level view of market exposure and credit spread, equity, and rate sensitivities — adopted team-wide, saving ~4 hours per analyst weekly.</li>
-              <li>Automated the daily key risk indicator indices and heat map refresh; built a previously uncovered <strong>real estate indicator</strong> from scratch as an exposure-weighted REIT and mREIT basket with AR(1) smoothing and 3–4 quarter lags sized to how quickly public moves reach private marks.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item" id="exp-si">
-        <div class="timeline-header" onclick="toggleExp('exp-si')">
-          <div class="timeline-header-left">
-            <p class="timeline-date">Aug 2025 – Present</p>
-            <h3 class="timeline-role">Supplemental Instruction Leader</h3>
-            <p class="timeline-org">USC Dornsife Next Generation Science Programs · Los Angeles, CA</p>
-          </div>
-          <svg class="timeline-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="timeline-body">
-          <div class="timeline-body-inner">
-            <ul class="timeline-bullets">
-              <li>Lead <strong>3 sessions per week</strong> for ~100 undergraduates per semester in ECON 317 (Statistics for Economists), writing notes, problem sets, and exam reviews from scratch.</li>
-              <li>One of only <strong>2 SI Leaders</strong> in USC's economics department.</li>
-            </ul>
-            <a href="https://dornsife.usc.edu/next-gen-science/supplemental-instruction/" class="rc-link" target="_blank" style="margin-top:.7rem;display:inline-flex;font-size:.79rem;">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="13" height="13"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-              USC Dornsife · Supplemental Instruction Program
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item" id="exp-ra">
-        <div class="timeline-header" onclick="toggleExp('exp-ra')">
-          <div class="timeline-header-left">
-            <p class="timeline-date">Jun 2025 – Jan 2026</p>
-            <h3 class="timeline-role">Undergraduate Research Assistant</h3>
-            <p class="timeline-org">Dr. James Alcala, USC · Los Angeles, CA</p>
-          </div>
-          <svg class="timeline-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="timeline-body">
-          <div class="timeline-body-inner">
-            <ul class="timeline-bullets">
-              <li>Investigated <strong>inherent bias in LLMs</strong> (GPT-5, GPT-5 Nano, Ollama, Gemini) across viewpoint, sentiment, and context.</li>
-              <li>Built a <strong>LangGraph summarization pipeline</strong> with attention-inspired MapReduce refinement, cutting 40+ page review from ~1 hour to under 5 minutes.</li>
-              <li>Incorporated attention-inspired message passing so chunk-level summaries refine each other, achieving <strong>2–3× faster processing</strong> while improving long-document summaries.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item" id="exp-pool">
-        <div class="timeline-header" onclick="toggleExp('exp-pool')">
-          <div class="timeline-header-left">
-            <p class="timeline-date">Jun 2024 – Aug 2024</p>
-            <h3 class="timeline-role">Manager on Duty</h3>
-            <p class="timeline-org">Palo Alto Swim and Sport · Palo Alto, CA</p>
-          </div>
-          <svg class="timeline-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </div>
-        <div class="timeline-body">
-          <div class="timeline-body-inner">
-            <ul class="timeline-bullets">
-              <li>Directed operations for a rotating team of <strong>~15–20 daily staff</strong>, coordinating scheduling and safety for 150–500 daily patrons.</li>
-            </ul>
-            <img src="pool.webp" alt="Palo Alto Swim and Sport" loading="lazy" style="width:100%;border-radius:8px;margin-top:1rem;display:block;object-fit:cover;max-height:280px;aspect-ratio:1600/918;" />
-          </div>
-        </div>
-      </div>
-
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Talk to me about risk, research or drawing.</h2>
+      <p class="mail"><a href="mailto:jake.l.waldo@gmail.com">jake.l.waldo@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/jacobwaldo235">LinkedIn</a> <a href="Jacob_waldo_resume.pdf">Résumé (PDF)</a></p>
     </div>
-    </div><!-- /section-body about-body -->
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- RESEARCH -->
-<section id="research">
-  <div class="container">
-    <div class="section-header" onclick="toggleSection('research')">
-      <p class="section-label">02 / Research & Projects</p>
-      <h2 class="section-title">Selected Work</h2>
-      <div class="section-line"></div>
-      <button class="section-toggle-btn" aria-label="Toggle section">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-    </div>
-    <p class="section-hook">Bloomberg Terminal options paper (with interactive charts), Fed Challenge presentation, and an LLM pipeline — all using real data.</p>
-    <div class="section-body" id="research-body">
-    <div class="research-carousel-wrap">
-
-      <!-- Carousel Tab Navigation -->
-      <div class="carousel-tabs-nav">
-        <button class="carousel-tab-arr" onclick="prevSlide()" aria-label="Previous">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <div class="carousel-tab-list">
-          <button class="carousel-tab-item active" id="ctab-0" onclick="goToSlide(0)">
-            <span class="cti-tag">Paper · 2025</span>
-            <span class="cti-title">Early-Exercise Premium</span>
-          </button>
-          <button class="carousel-tab-item" id="ctab-1" onclick="goToSlide(1)">
-            <span class="cti-tag">Competition · 2025</span>
-            <span class="cti-title">Federal Reserve Challenge</span>
-          </button>
-          <button class="carousel-tab-item" id="ctab-2" onclick="goToSlide(2)">
-            <span class="cti-tag">Research · 2025</span>
-            <span class="cti-title">LLM Bias Pipeline</span>
-          </button>
-        </div>
-        <!-- Mobile-only: single active tab indicator -->
-        <div class="carousel-mobile-indicator" id="cmi">
-          <span class="cmi-tag">Paper · 2025</span>
-          <span class="cmi-title">Early-Exercise Premium</span>
-          <span class="cmi-counter">1 / 3</span>
-        </div>
-        <button class="carousel-tab-arr" onclick="nextSlide()" aria-label="Next">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
-      </div>
-
-      <div class="research-carousel-viewport">
-
-      <!-- SLIDE 1: EEP PAPER -->
-      <div class="research-slide active" id="slide-0">
-      <div class="research-card">
-        <div class="rc-header">
-          <div class="rc-tag-col">
-            <span class="rc-tag">Paper · 2025</span>
-          </div>
-          <div>
-            <h3 class="rc-title">Determinants of the Early-Exercise Premium for American Puts</h3>
-            <div class="rm-wrap rm-clamped" style="--rm-h:6.5em">
-              <div class="rc-desc-group">
-                <p class="rc-desc">
-                  Led a 2-person team building a reusable framework to infer the Early-Exercise Premium (EEP), the additional value of an American put over its European counterpart, directly from American option chains without requiring European comparables.
-                  The core idea: bound EEP between no-arbitrage limits derived from put-call parity, then use Monte Carlo simulation (1,000 runs, ~486k simulated points with antithetic variates) to sample the latent premium within those bounds.
-                  Bounds calculation was fully automated for reproducibility and scalability, and GPU acceleration (CuPy) reduced runtime 26× (from 5.6s to 0.2s) on workloads equivalent to 25M option pricing rows.
-                </p>
-                <p class="rc-desc" style="margin-top:-.4rem;">
-                  Applied to a single SPY $560 put chain (Bloomberg Terminal data) and confirmed with &gt;99.99% confidence that EEP declines as expiration approaches and rises with implied volatility — consistent with theory.
-                  The specific regression results are not meant to generalize beyond this chain; the contribution is the framework itself, which can be reapplied to other underlyings, strikes, and time periods.
-                </p>
-              </div>
-              <div class="rm-fade" onclick="rmExpand(this)"><span>…more</span></div>
-            </div>
-            <div class="rc-pills">
-              <span class="pill">No-Arbitrage Bounds</span><span class="pill">Monte Carlo</span>
-              <span class="pill">Bloomberg Terminal</span><span class="pill">ARMA(3,0,3)</span>
-              <span class="pill">CuPy / GPU · 26× speedup</span><span class="pill">Put-Call Parity</span>
-            </div>
-            <a href="EEP_Det_Paper.pdf" class="rc-link" target="_blank">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 10v6m0 0-3-3m3 3 3-3M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2M7 7V5a2 2 0 012-2h6a2 2 0 012 2v2"/></svg>
-              Download Full Paper (PDF)
-            </a>
-          </div>
-        </div>
-
-        <!-- INTERACTIVE CHART -->
-        <button class="chart-toggle-btn" onclick="toggleChartSection(this)">View interactive charts ↓</button>
-        <div class="eep-chart-section">
-          <div class="chart-header">
-            <div>
-              <p class="chart-title">Interactive Research Findings</p>
-              <p class="chart-subtitle">SPY put · Strike $560 · Exp. June 20, 2025 · Bloomberg Terminal</p>
-            </div>
-            <div class="chart-tabs">
-              <button class="chart-tab active" onclick="switchTab('bounds', this)">EEP Bounds</button>
-              <button class="chart-tab" onclick="switchTab('coefs', this)">Coefficients</button>
-              <button class="chart-tab" onclick="switchTab('sens', this)">Sensitivity</button>
-            </div>
-          </div>
-
-          <!-- Panel 1: EEP Bounds -->
-          <div id="panel-bounds" class="chart-panel active">
-            <div class="chart-canvas-wrap">
-              <canvas id="chartBounds"></canvas>
-            </div>
-            <p class="coef-note">
-              EEP bounds for a single option chain: <strong>SPY put, strike $560, expiring June 20, 2025</strong>. 150 daily observations (t=1–241) sourced from Bloomberg Terminal. EEP<sub>max</sub> and EEP<sub>min</sub> are derived from put-call parity bounds adjusted for dividends and bid-ask spreads. The corridor narrows as expiration approaches, confirming the paper's central finding.
-            </p>
-          </div>
-
-          <!-- Panel 2: Coefficients -->
-          <div id="panel-coefs" class="chart-panel">
-            <div class="chart-canvas-wrap">
-              <canvas id="chartCoefs"></canvas>
-            </div>
-            <p class="coef-note">
-              Mean coefficient estimates across 1,000 Monte Carlo replications (ARMA(3,0,3) on ln(EEP)). Both significant at p &lt; 0.001. β<sub>T</sub> avg t-stat ≈ 44.1 &nbsp;|&nbsp; β<sub>ivM</sub> avg t-stat ≈ 15.7.
-            </p>
-          </div>
-
-          <!-- Panel 3: Sensitivity -->
-          <div id="panel-sens" class="chart-panel">
-            <div class="sens-controls">
-              <div class="sens-label">
-                Change in Implied Volatility:&nbsp;
-                <strong id="ivLabel">+5 percentage points</strong>
-              </div>
-              <input type="range" id="ivSlider" min="-10" max="20" value="5" step="1"
-                     oninput="updateSens(this.value)" />
-            </div>
-            <div class="sens-result">
-              <div class="sens-card">
-                <div class="sens-card-num" id="sensEEP">+337.1%</div>
-                <div class="sens-card-label">Expected % change in EEP<br><span style="font-family:monospace;font-size:.68rem">exp(0.295 × Δ ivM) − 1</span></div>
-              </div>
-              <div class="sens-card coral">
-                <div class="sens-card-num" id="sensTime">+143%</div>
-                <div class="sens-card-label">EEP increase per extra month<br><span style="font-family:monospace;font-size:.68rem">exp(β<sub>T</sub>/12) − 1 = exp(0.888) − 1</span></div>
-              </div>
-              <div class="sens-card" style="background:var(--bg2);border-color:var(--border)">
-                <div class="sens-card-num" style="color:var(--text-mid);font-size:1.2rem">10.65 / 0.295</div>
-                <div class="sens-card-label">β<sub>T</sub> / β<sub>ivM</sub> mean estimates<br>stable across all 1,000 MC replications</div>
-              </div>
-            </div>
-            <p class="coef-note">
-              Slide to explore: a volatility shock shifts the entire EEP surface. At baseline, 1 extra month of time-to-maturity raises EEP by ~142.9%; 1 percentage point higher IV raises EEP by ~34.3%.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      </div><!-- /slide-0 -->
-
-      <!-- SLIDE 2: FED CHALLENGE -->
-      <div class="research-slide" id="slide-1">
-      <div class="research-card">
-        <div class="rc-header">
-          <div class="rc-tag-col">
-            <span class="rc-tag">Competition · 2025</span>
-          </div>
-          <div>
-            <h3 class="rc-title">College Federal Reserve Challenge — Team Analyst</h3>
-            <div class="rm-wrap rm-clamped" style="--rm-h:6.5em">
-              <div class="rc-desc-group">
-                <p class="rc-desc">
-                  Competed as part of a 5-member USC team in the College Fed Challenge, a national competition judged by Federal Reserve economists where teams simulate an FOMC meeting and defend a rate decision. Our October 2025 presentation, <em>"Navigating Monetary Policy with No Risk-Free Path,"</em> assessed four areas of the economy: growth, inflation, the labor market, and financial conditions.
-                </p>
-                <p class="rc-desc">
-                  The core tension we identified: inflation was still running well above target (Core CPI at 2.9%, Core PCE at ~3.1%, PPI at 4.6%), with 1-year inflation expectations rising back to 3.4% — all pointing to unfinished business on price stability. The labor market, while soft in spots (June 2025 marked the first net job loss since COVID), was broadly balanced: the unemployment-to-job-openings ratio had returned to 1:1, and the Sahm Rule indicator had declined to 0.24%, suggesting gradual cooling rather than a recessionary break.
-                </p>
-                <p class="rc-desc">
-                  Our recommendation at the October 2025 meeting was to hold the Fed Funds Rate at 4.0–4.25%. We argued that further cuts would exacerbate still-elevated inflation without providing meaningful relief to a labor market that was softening gradually, not collapsing. We also flagged that markets were pricing in 50 bps of additional cuts by year-end, making a hold a credibility-reinforcing signal on the Fed's inflation commitment.
-                </p>
-              </div>
-              <div class="rm-fade" onclick="rmExpand(this)"><span>…more</span></div>
-            </div>
-            <div class="rc-pills">
-              <span class="pill">Monetary Policy</span><span class="pill">Macro Analysis</span>
-              <span class="pill">Bloomberg Terminal</span><span class="pill">Fed Challenge</span>
-              <span class="pill">CPI / PCE / PPI</span><span class="pill">Labor Market</span>
-            </div>
-          </div>
-        </div>
-        <div class="fed-proof">
-          <div class="fed-img-container">
-            <!-- Title slide screenshot; styled SVG fallback below if it fails to load -->
-            <img class="fed-screenshot" src="fed_challenge.webp" loading="lazy" alt="FOMC Meeting | October 2025 — Navigating Monetary Policy with No Risk-Free Path"
-                 onerror="this.style.display='none'; document.getElementById('fedFallback').classList.add('show')" />
-            <!-- Styled fallback if image not present -->
-            <div id="fedFallback" class="fed-slide-fallback">
-              <div class="fed-slide-header">FOMC Meeting &nbsp;|&nbsp; October 2025</div>
-              <div class="fed-slide-body">
-                <div class="fed-seal">
-                  <svg width="90" height="90" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="48" fill="none" stroke="#111" stroke-width="2.5"/>
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="#111" stroke-width="1.5"/>
-                    <text x="50" y="18" text-anchor="middle" font-size="6.5" font-family="serif" fill="#111" letter-spacing="2">UNITED STATES</text>
-                    <text x="50" y="85" text-anchor="middle" font-size="6.5" font-family="serif" fill="#111" letter-spacing="1">FEDERAL RESERVE SYSTEM</text>
-                    <!-- Eagle body approximation -->
-                    <ellipse cx="50" cy="50" rx="14" ry="12" fill="#111" opacity=".85"/>
-                    <ellipse cx="50" cy="44" rx="8" ry="7" fill="#111" opacity=".9"/>
-                    <circle cx="50" cy="39" r="4.5" fill="#111"/>
-                    <!-- Wings -->
-                    <path d="M36 50 Q30 40 22 44 Q28 52 36 52Z" fill="#111" opacity=".8"/>
-                    <path d="M64 50 Q70 40 78 44 Q72 52 64 52Z" fill="#111" opacity=".8"/>
-                    <!-- Dots -->
-                    <circle cx="50" cy="92" r="2" fill="#111"/>
-                    <circle cx="50" cy="8" r="2" fill="#111"/>
-                  </svg>
-                </div>
-                <div class="fed-slide-text">
-                  <h3>Navigating Monetary Policy with<br>No Risk-Free Path</h3>
-                  <p style="margin-top:.5rem;color:var(--text-dim);">USC Fed Challenge Team · October 2025</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      </div><!-- /slide-1 -->
-
-      <!-- SLIDE 3: LLM BIAS -->
-      <div class="research-slide" id="slide-2">
-      <div class="research-card">
-        <div class="rc-header">
-          <div class="rc-tag-col">
-            <span class="rc-tag">Research · 2025</span>
-          </div>
-          <div>
-            <h3 class="rc-title">LLM Bias Detection & Summarization Pipeline</h3>
-            <div class="rm-wrap rm-clamped" style="--rm-h:5.5em">
-              <div class="rc-desc-group">
-                <p class="rc-desc">
-                  Investigating inherent bias in large language models (GPT-5, GPT-5 Nano, Ollama, Gemini)
-                  by analyzing how viewpoint, sentiment, and context shift across models and prompts.
-                  Built a LangGraph-powered summarization pipeline with attention-inspired message passing and
-                  MapReduce-style iterative refinement.
-                </p>
-                <p style="font-size:.83rem;color:var(--text-mid);margin-top:.5rem;">Reduced 40+ page manual document review from ~1 hour to under 5 minutes. 2–3× faster processing of long documents.</p>
-              </div>
-              <div class="rm-fade" onclick="rmExpand(this)"><span>…more</span></div>
-            </div>
-            <div class="rc-pills">
-              <span class="pill">LangGraph</span><span class="pill">GPT-5 / Gemini</span>
-              <span class="pill">NLP</span><span class="pill">MapReduce</span><span class="pill">Bias Analysis</span>
-            </div>
-          </div>
-        </div>
-      </div>
-      </div><!-- /slide-2 -->
-
-      </div><!-- /research-carousel-viewport -->
-
-    </div><!-- /research-carousel-wrap -->
-    </div><!-- /section-body research-body -->
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- SKILLS & CREDENTIALS -->
-<section id="skills" class="section-even">
-  <div class="container">
-    <div class="section-header" onclick="toggleSection('skills')">
-      <p class="section-label">03 / Skills & Credentials</p>
-      <h2 class="section-title">Toolkit & Credentials</h2>
-      <div class="section-line"></div>
-      <button class="section-toggle-btn" aria-label="Toggle section">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-    </div>
-    <p class="section-hook">FRM® Part I — top quartile across all four domains. Python, R, Bloomberg Terminal, and more skills inside.</p>
-    <div class="section-body" id="skills-body">
-    <div class="skills-certs-grid">
-
-      <!-- LEFT: FRM Certification -->
-      <div class="cert-card">
-        <div class="cert-logo-band">
-          <img src="garp-logo.webp" alt="GARP — Global Association of Risk Professionals" class="cert-garp-logo" loading="lazy" width="820" height="198" />
-        </div>
-        <div class="cert-top">
-          <div>
-            <h3 class="cert-title">FRM® Part I — Passed</h3>
-            <p class="cert-org">Global Association of Risk Professionals · August 2025</p>
-            <a class="cert-badge-link" href="https://my.garp.org/DigitalBadgeFRMI?id=003Po00000knEdgIAE" target="_blank">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-              View Digital Badge
-            </a>
-          </div>
-          <p class="cert-quartile">Top quartile (76th–100th percentile) across all four exam domains.</p>
-        </div>
-        <div class="cert-scores">
-          <div class="cert-score-item">
-            <span class="cert-score-name">Foundations of Risk Management</span>
-            <span class="cert-score-val">76th–100th</span>
-          </div>
-          <div class="cert-score-item">
-            <span class="cert-score-name">Quantitative Analysis</span>
-            <span class="cert-score-val">76th–100th</span>
-          </div>
-          <div class="cert-score-item">
-            <span class="cert-score-name">Financial Markets & Products</span>
-            <span class="cert-score-val">76th–100th</span>
-          </div>
-          <div class="cert-score-item">
-            <span class="cert-score-name">Valuation & Risk Models</span>
-            <span class="cert-score-val">76th–100th</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- RIGHT: Skills -->
-      <div class="skills-collapse-wrap" id="skills-collapse-wrap">
-      <div class="skills-grid">
-        <div class="skill-group">
-          <div class="skill-group-title">Programming</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span><span class="skill-tag">NumPy</span>
-            <span class="skill-tag">Pandas</span><span class="skill-tag">Matplotlib</span>
-            <span class="skill-tag">CuPy</span><span class="skill-tag">SQL</span>
-            <span class="skill-tag">C++</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-title">Quantitative Finance</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Monte Carlo Simulation</span>
-            <span class="skill-tag">Derivatives Valuation</span>
-            <span class="skill-tag">Fixed Income</span>
-            <span class="skill-tag">Market Risk</span>
-            <span class="skill-tag">Options Pricing</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-title">Tools & Platforms</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Bloomberg Terminal</span>
-            <span class="skill-tag">Stata</span><span class="skill-tag">Excel</span>
-            <span class="skill-tag">LangGraph</span><span class="skill-tag">Git</span>
-            <span class="skill-tag">GPU Computing</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <div class="skill-group-title">Mathematics</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Probability Theory</span>
-            <span class="skill-tag">Linear Algebra</span>
-            <span class="skill-tag">Econometrics</span>
-            <span class="skill-tag">Multivariable Calc</span>
-            <span class="skill-tag">Time Series</span>
-          </div>
-        </div>
-      </div>
-      </div><!-- /skills-collapse-wrap -->
-      <button class="skills-more-btn" onclick="toggleSkills(this)">Show all skills ↓</button>
-
-    </div>
-    </div><!-- /section-body skills-body -->
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ART / BEYOND THE RESUME -->
-<section id="art">
-  <div class="container">
-    <div class="section-header" onclick="toggleSection('art')">
-      <p class="section-label">04 / Beyond the Resume</p>
-      <h2 class="section-title">Art & Illustration</h2>
-      <div class="section-line"></div>
-      <button class="section-toggle-btn" aria-label="Toggle section">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-    </div>
-    <p class="section-hook">Featured piece on the biology of anxiety and stress — with a full written breakdown. Plus a gallery of oil, ink, and graphite work.</p>
-    <div class="section-body" id="art-body">
-    <p class="art-intro">Outside of coursework and research, I paint and draw. Most of the work explores psychology, the body, and social pressure, usually through a recurring cast of skeletons, vines, and hands. The pieces below are a mix of graphite, ink, and oil.</p>
-
-    <!-- FEATURED PIECE -->
-    <div class="art-featured">
-      <div class="art-featured-img-wrap" onclick="openLightbox('anxiety.jpeg','The Body\'s Response to Chronic Anxiety and Stress')">
-        <img src="anxiety.webp" alt="The Body's Response to Chronic Anxiety and Stress" class="art-featured-img" loading="lazy" />
-      </div>
-      <div class="art-featured-text">
-        <span class="rc-tag" style="display:inline-block;margin-bottom:.55rem;">Featured · 2025</span>
-        <h3 class="art-featured-title">The Body's Response to Chronic Anxiety and Stress</h3>
-        <span class="art-featured-medium">Ink, coffee wash, acrylic marker on paper</span>
-        <div class="rm-wrap rm-clamped" style="--rm-h:4.8em">
-          <p class="art-featured-desc" style="margin-bottom:0">
-            Most illustrations of anxiety focus on the psychological or social dimensions: what it feels like, or how it's perceived. This piece tries to fill a different gap, asking what is actually happening inside the body. It draws on the biology of chronic stress (the HPA axis, allostatic load, and the SAM system) and looks at how medications like Escitalopram partially, but not completely, restore order.
-          </p>
-          <div class="rm-fade" onclick="rmExpand(this)"><span>…more</span></div>
-        </div>
-        <button class="art-acc-btn" onclick="toggleArtAcc()">
-          Read the explanation
-          <svg class="art-acc-chevron" id="art-acc-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div class="art-acc-body" id="art-acc-body">
-          <div class="art-acc-inner">
-            <p><strong>Allostatic Load.</strong> The vines wrapping around the brain and chest represent neural atrophy and declining muscle protein, both hallmarks of prolonged HPA axis activation. The coffee stains on the canvas stand in for bone deterioration and the late nights caused by stress-related sleep disturbances. The chaotic scribbles are the feedback loop itself: stress triggers cortisol release, resistance builds, which demands even more cortisol, which compounds the damage.</p>
-            <p><strong>Sympatho-Adrenomedullary System.</strong> The heart sitting outside the ribcage represents the physical sensation of a panic attack, specifically the feeling of your heart beating out of your chest. Vines around the throat simulate the shortness of breath that accompanies acute anxiety episodes.</p>
-            <p><strong>Mitigants.</strong> The magenta boxes are the only structured, geometric elements in the piece, representing SSRIs like Escitalopram. They bring order to isolated corners of the composition. But the surrounding chaos remains: medication reduces cortisol, not everything.</p>
-            <a href="art_piece.pdf" class="rc-link" target="_blank">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14"><path d="M12 10v6m0 0-3-3m3 3 3-3M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2M7 7V5a2 2 0 012-2h6a2 2 0 012 2v2"/></svg>
-              Full Written Explanation (PDF)
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- GALLERY -->
-    <div class="art-gallery">
-
-      <div class="art-item">
-        <div class="art-img-wrap">
-          <img src="perfectionism.webp" alt="Perfectionism" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
-        </div>
-        <div class="art-caption">
-          <span class="art-caption-title">Perfectionism</span>
-          <span class="art-caption-medium">Graphite on paper</span>
-          <p class="art-caption-desc">Anxiety over imperfection preventing work from even starting. Hands paused mid-motion, unable to commit to the first mark.</p>
-        </div>
-      </div>
-
-      <div class="art-item">
-        <div class="art-img-wrap">
-          <img src="stress.webp" alt="Overworked" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
-        </div>
-        <div class="art-caption">
-          <span class="art-caption-title">Overworked</span>
-          <span class="art-caption-medium">Ink on paper</span>
-          <p class="art-caption-desc">The external pressure many young people feel to overperform in everything. Drowning in the volume of it, arms still reaching for more.</p>
-        </div>
-      </div>
-
-      <div class="art-item">
-        <div class="art-img-wrap">
-          <img src="expectations.webp" alt="Puppeteer" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
-        </div>
-        <div class="art-caption">
-          <span class="art-caption-title">Puppeteer</span>
-          <span class="art-caption-medium">Graphite and acrylic on paper</span>
-          <p class="art-caption-desc">External forces pulling the strings. Vivid, willful hands above controlling a skeleton that has no say in the direction it moves.</p>
-        </div>
-      </div>
-
-      <div class="art-item">
-        <div class="art-img-wrap">
-          <img src="better_future.webp" alt="Expectations" loading="lazy" onclick="openLightbox(this.src, this.alt)" />
-        </div>
-        <div class="art-caption">
-          <span class="art-caption-title">Expectations</span>
-          <span class="art-caption-medium">Oil on canvas</span>
-          <p class="art-caption-desc">Good intentions dragging the bottom hand into a better environment, even as the process destroys it. The vines that carry the flowers also unravel the hand below.</p>
-        </div>
-      </div>
-
-    </div>
-    </div><!-- /section-body art-body -->
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- CONTACT -->
-<section id="contact" class="section-even">
-  <div class="container">
-    <!-- Mobile-only section header (hidden on desktop via CSS) -->
-    <div class="section-header" onclick="toggleSection('contact')">
-      <p class="section-label">05 / Contact</p>
-      <h2 class="section-title">Let's Connect</h2>
-      <div class="section-line"></div>
-      <button class="section-toggle-btn" aria-label="Toggle section">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-      </button>
-    </div>
-    <p class="section-hook">Email, LinkedIn, and résumé — all listed below.</p>
-    <div class="section-body" id="contact-body">
-    <div class="contact-inner">
-      <div class="contact-text">
-        <!-- These are hidden on mobile (section-header above takes over) -->
-        <div class="section-label contact-mobile-hide" style="margin-bottom:.6rem;">05 / Contact</div>
-        <h2 class="contact-mobile-hide">Let's Connect</h2>
-        <div class="section-line contact-mobile-hide" style="margin-bottom:1.2rem;"></div>
-        <p>Whether you're interested in discussing research, risk, or just want to connect — I'd love to hear from you.</p>
-      </div>
-      <div class="contact-links">
-        <a class="contact-link" href="mailto:jake.l.waldo@gmail.com">
-          <div class="cl-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-          </div>
-          <div><div class="cl-label">Email</div><div class="cl-value">jake.l.waldo@gmail.com</div></div>
-        </a>
-        <a class="contact-link" href="https://linkedin.com/in/jacobwaldo235" target="_blank">
-          <div class="cl-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          </div>
-          <div><div class="cl-label">LinkedIn</div><div class="cl-value">linkedin.com/in/jacobwaldo235</div></div>
-        </a>
-        <a class="contact-link" href="Jacob_waldo_resume.pdf" target="_blank">
-          <div class="cl-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-          </div>
-          <div><div class="cl-label">Résumé</div><div class="cl-value">Download PDF</div></div>
-        </a>
-      </div>
-    </div>
-    </div><!-- /section-body contact-body -->
-  </div>
-</section>
-
-<!-- LIGHTBOX -->
-<div class="lightbox-overlay" id="lightbox" onclick="closeLightbox(event)">
-  <button class="lightbox-close" onclick="closeLightbox()">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-  </button>
-  <img class="lightbox-img" id="lightboxImg" src="" alt="" />
-</div>
-
+  </section>
 </main>
 
-<!-- FOOTER -->
-<footer>
-  <span>© 2026 Jacob Waldo</span>
-  <span>B.S. Economics & Data Science · USC · <a href="https://linkedin.com/in/jacobwaldo235" target="_blank">LinkedIn</a></span>
-</footer>
+<footer class="wrap">© 2026 Jacob Waldo</footer>
 
-<script>
-/* ── LIGHTBOX ────────────────────────────────────────────── */
-function openLightbox(src, alt) {
-  const lb = document.getElementById('lightbox');
-  const img = document.getElementById('lightboxImg');
-  img.src = src;
-  img.alt = alt || '';
-  lb.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function closeLightbox(e) {
-  if (e && e.target !== document.getElementById('lightbox') && !e.target.classList.contains('lightbox-close') && !e.target.closest('.lightbox-close')) return;
-  document.getElementById('lightbox').classList.remove('open');
-  document.body.style.overflow = '';
-}
-document.addEventListener('keydown', function(e) {
-  if (e.key === 'Escape') { document.getElementById('lightbox').classList.remove('open'); document.body.style.overflow = ''; }
-});
-
-/* ── ART ACCORDION ───────────────────────────────────────── */
-function toggleArtAcc() {
-  const body = document.getElementById('art-acc-body');
-  const chev = document.getElementById('art-acc-chev');
-  const isOpen = body.classList.toggle('open');
-  chev.style.transform = isOpen ? 'rotate(180deg)' : '';
-}
-
-/* ── EXPERIENCE ACCORDION ────────────────────────────────── */
-function toggleExp(id) {
-  const item = document.getElementById(id);
-  item.classList.toggle('open');
-}
-
-/* ── RESEARCH CAROUSEL ───────────────────────────────────── */
-let _currentSlide = 0;
-
-function goToSlide(n) {
-  const slides = document.querySelectorAll('.research-slide');
-  const tabs = document.querySelectorAll('.carousel-tab-item');
-  slides[_currentSlide].classList.remove('active');
-  if (tabs[_currentSlide]) tabs[_currentSlide].classList.remove('active');
-  _currentSlide = ((n % slides.length) + slides.length) % slides.length;
-  slides[_currentSlide].classList.add('active');
-  if (tabs[_currentSlide]) tabs[_currentSlide].classList.add('active');
-  // update mobile indicator
-  const cmi = document.getElementById('cmi');
-  if (cmi && tabs[_currentSlide]) {
-    cmi.querySelector('.cmi-tag').textContent = tabs[_currentSlide].querySelector('.cti-tag').textContent;
-    cmi.querySelector('.cmi-title').textContent = tabs[_currentSlide].querySelector('.cti-title').textContent;
-    cmi.querySelector('.cmi-counter').textContent = (_currentSlide + 1) + ' / ' + slides.length;
-  }
-  // re-clamp any expanded read-more on slide change
-  document.querySelectorAll('.rm-wrap').forEach(w => w.classList.add('rm-clamped'));
-}
-function prevSlide() { goToSlide(_currentSlide - 1); }
-function nextSlide() { goToSlide(_currentSlide + 1); }
-
-/* ── MOBILE NAV ─────────────────────────────────────────── */
-function toggleMobileNav() {
-  const btn = document.getElementById('navHamburger');
-  const drawer = document.getElementById('mobileNavDrawer');
-  const overlay = document.getElementById('mobileNavOverlay');
-  const open = drawer.classList.toggle('open');
-  overlay.classList.toggle('open');
-  btn.classList.toggle('open');
-  document.body.style.overflow = open ? 'hidden' : '';
-}
-function closeMobileNav() {
-  document.getElementById('navHamburger').classList.remove('open');
-  document.getElementById('mobileNavDrawer').classList.remove('open');
-  document.getElementById('mobileNavOverlay').classList.remove('open');
-  document.body.style.overflow = '';
-}
-
-/* ── SECTION COLLAPSIBLES ───────────────────────────────── */
-function toggleSection(id) {
-  // Only collapse/expand on mobile
-  if (window.innerWidth > 750) return;
-  var body = document.getElementById(id + '-body');
-  var section = document.getElementById(id);
-  if (!body) return;
-  var isOpen = body.classList.toggle('open');
-  section.classList.toggle('sec-expanded', isOpen);
-}
-function expandSection(id) {
-  var body = document.getElementById(id + '-body');
-  var section = document.getElementById(id);
-  if (!body) return;
-  body.classList.add('open');
-  section.classList.add('sec-expanded');
-}
-function closeMobileNavAndExpand(id) {
-  closeMobileNav();
-  // Wait for nav drawer to slide away, then expand + scroll
-  setTimeout(function() {
-    expandSection(id);
-    var el = document.getElementById(id);
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }, 320);
-}
-
-/* ── SKILLS COLLAPSE TOGGLE ─────────────────────────────── */
-function toggleSkills(btn) {
-  const wrap = document.getElementById('skills-collapse-wrap');
-  const expanded = wrap.classList.toggle('expanded');
-  btn.textContent = expanded ? 'Show less ↑' : 'Show all skills ↓';
-}
-
-/* ── INLINE …MORE EXPAND ─────────────────────────────────── */
-function rmExpand(el) {
-  el.closest('.rm-wrap').classList.remove('rm-clamped');
-}
-
-/* ── CHART SECTION TOGGLE ────────────────────────────────── */
-function toggleChartSection(btn) {
-  const section = btn.nextElementSibling;
-  const open = section.classList.toggle('chart-open');
-  btn.textContent = open ? 'Hide charts ↑' : 'View interactive charts ↓';
-}
-
-/* ── CHART TABS ──────────────────────────────────────────── */
-function switchTab(name, tab) {
-  document.querySelectorAll('.chart-panel').forEach(p => p.classList.remove('active'));
-  document.querySelectorAll('.chart-tab').forEach(t => t.classList.remove('active'));
-  document.getElementById('panel-' + name).classList.add('active');
-  tab.classList.add('active');
-  if (name === 'coefs' && !window._coefsDrawn) { drawCoefs(); window._coefsDrawn = true; }
-}
-
-/* ── CHART 1: EEP BOUNDS — actual Bloomberg Terminal data ───── */
-/* Wrapped in DOMContentLoaded so it runs after the deferred Chart.js loads */
-document.addEventListener('DOMContentLoaded', function() {
-  // Keep the long SEO title in <title> for Google, show a short version in the tab
-  document.title = 'Jake Waldo';
-(function drawBounds() {
-  const labels = [1,2,3,4,5,6,7,8,12,13,14,15,16,17,20,21,22,23,24,25,26,27,28,29,30,32,33,34,36,37,38,39,40,41,45,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,70,71,72,73,74,76,82,84,85,86,87,88,89,91,92,93,94,95,97,98,99,100,101,102,104,109,110,111,114,115,116,118,119,120,122,125,127,128,130,132,133,137,138,139,140,144,146,148,149,152,153,155,156,157,158,162,163,165,167,174,176,177,178,181,183,184,185,186,189,193,198,199,200,201,202,203,204,209,210,212,214,215,217,219,220,222,223,227,228,230,231,232,240,241];
-  const eepMax = [14.8077,18.4053,11.1346,14.8249,14.0626,17.029,16.3928,15.9876,13.5129,12.2966,13.0413,12.8017,11.8786,12.0286,11.1667,10.6763,11.1425,11.3928,10.9652,10.7937,12.018,12.8361,11.0194,10.8361,10.7588,9.8052,9.6878,9.6047,8.8359,9.4555,9.6838,8.4474,9.8219,8.8078,7.2556,6.3158,7.1314,6.1838,6.574,5.9335,5.8567,6.4968,6.0152,6.3881,6.5721,6.7233,6.458,6.5488,7.5094,6.5668,7.2776,7.1732,7.6849,7.4542,7.2709,12.7723,10.4555,11.5462,10.8979,12.5399,12.6394,10.6511,7.7318,7.3227,6.9418,7.3734,7.6482,6.8847,8.6901,7.4418,7.3896,8.6339,7.9344,9.8026,7.8975,7.6786,8.0295,7.3177,7.3028,7.2568,6.7591,4.6668,4.4887,4.8793,3.9945,4.0006,3.8249,3.6798,3.4527,3.9154,3.5363,3.1307,3.3374,2.7758,3.9608,2.6208,3.9941,2.9043,2.6946,2.4852,2.3316,2.7992,1.2461,2.0007,2.1515,2.3038,2.5728,1.9957,2.2678,2.9634,2.8949,2.3529,2.6125,2.3294,3.8799,1.3471,0.8756,1.9909,1.2493,1.8593,2.0622,2.1589,2.8185,2.81,5.879,5.4953,2.3988,2.3229,2.859,2.6265,2.6249,3.096,3.0775,0.7748,1.9385,1.9002,1.6955,1.6476,2.3805,3.1627,2.1786,1.5022,2.0093,1.7245,1.6703,1.4771,4.1121,4.9566,2.7821,1.8247];
-  const eepMin = [4.8617,6.26,0.4996,5.0879,4.6918,5.0761,6.4016,6.134,4.2621,3.3948,3.5384,3.575,3.041,2.9107,1.663,1.3014,1.1871,2.0756,1.566,1.39,2.4444,3.0314,1.4938,1.4074,1.3382,1.4526,1.344,1.2166,0.046,0,0.5818,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1.4497,0.8263,1.1871,1.5178,1.3076,1.0381,0.0383,0,0,0,0.1861,0,0,0.0664,0.0475,1.1627,0,1.3366,0.3666,0.0184,0.5073,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0];
-
-  const ctx = document.getElementById('chartBounds').getContext('2d');
-  new Chart(ctx, {
-    type: 'line',
-    data: {
-      labels,
-      datasets: [
-        {
-          label: 'EEPₘₐₓ (upper bound)',
-          data: eepMax,
-          borderColor: '#e55252',
-          backgroundColor: 'rgba(229,82,82,.08)',
-          borderWidth: 1.5,
-          pointRadius: 0,
-          tension: 0.3,
-          fill: '+1',
-        },
-        {
-          label: 'EEPₘᵢₙ (lower bound)',
-          data: eepMin,
-          borderColor: '#3b82f6',
-          backgroundColor: 'rgba(59,130,246,.07)',
-          borderWidth: 1.5,
-          pointRadius: 0,
-          tension: 0.3,
-          fill: false,
-        }
-      ]
-    },
-    options: {
-      responsive: true, maintainAspectRatio: false,
-      interaction: { mode: 'index', intersect: false },
-      plugins: {
-        legend: { position: 'top', labels: { font: { family: 'Inter', size: 11 }, boxWidth: 14, padding: 16 } },
-        tooltip: {
-          callbacks: {
-            label: ctx => ` ${ctx.dataset.label}: $${ctx.parsed.y.toFixed(2)}`
-          }
-        }
-      },
-      scales: {
-        x: {
-          title: { display: true, text: 'Trading Day', font: { family: 'Inter', size: 11 }, color: '#64748b' },
-          grid: { color: 'rgba(0,0,0,.04)' },
-          ticks: { font: { family: 'Inter', size: 10 }, color: '#94a3b8', maxTicksLimit: 10 }
-        },
-        y: {
-          title: { display: true, text: 'EEP ($)', font: { family: 'Inter', size: 11 }, color: '#64748b' },
-          grid: { color: 'rgba(0,0,0,.04)' },
-          ticks: { font: { family: 'Inter', size: 10 }, color: '#94a3b8', callback: v => '$' + v.toFixed(1) }
-        }
-      }
-    }
-  });
-})();
-}); // end DOMContentLoaded
-
-/* ── CHART 2: COEFFICIENTS ───────────────────────────────── */
-function drawCoefs() {
-  const ctx = document.getElementById('chartCoefs').getContext('2d');
-  // Monte Carlo means & 95% CI (from paper)
-  const coefs = [
-    { label: 'β_T  (Time-to-Maturity)', mean: 10.6513, lo: 10.22, hi: 11.00, color: '#1e40af', bg: 'rgba(30,64,175,.12)' },
-    { label: 'β_ivM  (Implied Volatility)', mean: 0.2952, lo: 0.2186, hi: 0.3882, color: '#e55252', bg: 'rgba(229,82,82,.12)' },
-  ];
-
-  // Draw a horizontal "forest-plot" style chart
-  new Chart(ctx, {
-    type: 'bar',
-    data: {
-      labels: coefs.map(c => c.label),
-      datasets: [
-        {
-          label: 'Mean coefficient',
-          data: coefs.map(c => c.mean),
-          backgroundColor: coefs.map(c => c.bg),
-          borderColor: coefs.map(c => c.color),
-          borderWidth: 2,
-          borderRadius: 6,
-        }
-      ]
-    },
-    options: {
-      indexAxis: 'y',
-      responsive: true, maintainAspectRatio: false,
-      plugins: {
-        legend: { display: false },
-        tooltip: {
-          callbacks: {
-            afterLabel: (ctx) => {
-              const c = coefs[ctx.dataIndex];
-              return `95% CI: [${c.lo}, ${c.hi}]\nt-stat ≈ ${ctx.dataIndex === 0 ? '44.1' : '15.7'} (p < 0.001)`;
-            }
-          }
-        }
-      },
-      scales: {
-        x: {
-          grid: { color: 'rgba(0,0,0,.04)' },
-          ticks: { font: { family: 'JetBrains Mono', size: 10 }, color: '#94a3b8' },
-          title: { display: true, text: 'Coefficient estimate (ln scale)', font: { family: 'Inter', size: 11 }, color: '#64748b' }
-        },
-        y: {
-          grid: { display: false },
-          ticks: { font: { family: 'Inter', size: 11 }, color: '#334155' }
-        }
-      }
-    }
-  });
-
-  // Draw CI bars as annotations using custom after-draw plugin
-  // (Simple approach: draw error bars on top via plugin)
-  // We'll add 95% CI error bar lines via a canvas overlay hack
-  setTimeout(() => drawCIBars(), 80);
-}
-
-function drawCIBars() {
-  const canvas = document.getElementById('chartCoefs');
-  const chart = Chart.getChart(canvas);
-  if (!chart) return;
-  const ctx = canvas.getContext('2d');
-  const meta0 = chart.getDatasetMeta(0);
-  const bars = meta0.data;
-
-  const cis = [{lo: 10.22, hi: 11.00}, {lo: 0.2186, hi: 0.3882}];
-  const colors = ['#1e40af', '#e55252'];
-  const xScale = chart.scales.x;
-  const barH = 6;
-
-  ctx.save();
-  bars.forEach((bar, i) => {
-    const cy = bar.y;
-    const x0 = xScale.getPixelForValue(cis[i].lo);
-    const x1 = xScale.getPixelForValue(cis[i].hi);
-    ctx.strokeStyle = colors[i];
-    ctx.lineWidth = 2.5;
-    ctx.beginPath();
-    ctx.moveTo(x0, cy - barH); ctx.lineTo(x0, cy + barH);
-    ctx.moveTo(x1, cy - barH); ctx.lineTo(x1, cy + barH);
-    ctx.moveTo(x0, cy); ctx.lineTo(x1, cy);
-    ctx.stroke();
-  });
-  ctx.restore();
-}
-
-/* ── SENSITIVITY CALCULATOR ──────────────────────────────── */
-function updateSens(val) {
-  val = parseInt(val);
-  const sign = val >= 0 ? '+' : '';
-  document.getElementById('ivLabel').textContent = sign + val + ' percentage point' + (Math.abs(val) !== 1 ? 's' : '');
-  const pct = (Math.exp(0.295 * val) - 1) * 100;
-  const sensEl = document.getElementById('sensEEP');
-  sensEl.textContent = (pct >= 0 ? '+' : '') + pct.toFixed(1) + '%';
-  sensEl.style.color = pct >= 0 ? '#1e40af' : '#e55252';
-}
-// Initialize
-updateSens(5);
-
-/* ── SWIPE GESTURES ────────────────────────────────────── */
-
-// Research carousel: Instagram-style swipe — adjacent slide peeks in as you drag
-(function() {
-  var vp = document.querySelector('.research-carousel-viewport');
-  if (!vp) return;
-  var sx = 0, sy = 0, st = 0, vpW = 0, tracking = false, adjSlide = null, adjDir = 0;
-
-  function allSlides() { return vp.querySelectorAll('.research-slide'); }
-  function getCurrent() { return vp.querySelector('.research-slide.active'); }
-
-  // Re-enable the CSS opacity/visibility transitions after we're done
-  function restoreTransitions() {
-    allSlides().forEach(function(el) { el.style.transition = ''; });
-  }
-
-  vp.addEventListener('touchstart', function(e) {
-    sx = e.touches[0].clientX;
-    sy = e.touches[0].clientY;
-    st = Date.now();
-    vpW = vp.offsetWidth || 320; // read layout once here, never in touchmove
-    tracking = false;
-    adjSlide = null; adjDir = 0;
-    // Kill CSS opacity/visibility transitions immediately so they can never
-    // fire during drag or the subsequent class-swap — this is the root cause
-    // of the "glitch" overlap effect.
-    allSlides().forEach(function(el) { el.style.transition = 'none'; });
-  }, { passive: true });
-
-  vp.addEventListener('touchmove', function(e) {
-    var dx = e.touches[0].clientX - sx;
-    var dy = e.touches[0].clientY - sy;
-
-    if (!tracking) {
-      if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
-      if (Math.abs(dx) <= Math.abs(dy)) {
-        // Vertical scroll — restore CSS transitions and let the page scroll
-        restoreTransitions();
-        return;
-      }
-      tracking = true;
-
-      var slides = allSlides();
-      var n = slides.length;
-      adjDir = dx < 0 ? 1 : -1;
-      var adjIdx = dx < 0 ? (_currentSlide + 1) % n : (_currentSlide - 1 + n) % n;
-      adjSlide = slides[adjIdx];
-      // Snap adjacent slide into position off-screen with no transition/opacity fade
-      adjSlide.style.cssText =
-        'transition:none;opacity:1;visibility:visible;' +
-        'position:absolute;top:0;left:0;width:100%;pointer-events:none;' +
-        'transform:translateX(' + (adjDir * vpW) + 'px)';
-    }
-
-    var s = getCurrent();
-    if (s) { s.style.transition = 'none'; s.style.transform = 'translateX(' + dx + 'px)'; }
-    if (adjSlide) adjSlide.style.transform = 'translateX(' + (adjDir * vpW + dx) + 'px)';
-  }, { passive: true });
-
-  function snapBack() {
-    var s = getCurrent();
-    var adj = adjSlide; adjSlide = null;
-
-    if (s) { s.style.transition = 'transform .22s ease'; s.style.transform = ''; }
-    if (adj) {
-      adj.style.transition = 'transform .22s ease';
-      adj.style.transform = 'translateX(' + (adjDir * vpW) + 'px)';
-      adj.addEventListener('transitionend', function h() {
-        adj.removeAttribute('style');
-        adj.removeEventListener('transitionend', h);
-        restoreTransitions();
-      });
-    } else if (s) {
-      s.addEventListener('transitionend', function h() {
-        s.style.transition = '';
-        s.removeEventListener('transitionend', h);
-        restoreTransitions();
-      });
-    }
-  }
-
-  vp.addEventListener('touchend', function(e) {
-    var wasTracking = tracking;
-    tracking = false;
-    if (!wasTracking) { restoreTransitions(); return; }
-
-    var dx  = e.changedTouches[0].clientX - sx;
-    var dt  = Math.max(Date.now() - st, 1);
-    var commit = Math.abs(dx) > vpW * 0.28 || (Math.abs(dx) > 18 && Math.abs(dx) / dt > 0.45);
-
-    if (commit) {
-      var s    = getCurrent();
-      var adj  = adjSlide;
-      var exitX = adjDir * -1 * vpW;
-
-      if (s)   { s.style.transition   = 'transform .28s ease'; s.style.transform   = 'translateX(' + exitX + 'px)'; }
-      if (adj) { adj.style.transition = 'transform .28s ease'; adj.style.transform = 'translateX(0)'; }
-
-      setTimeout(function() {
-        var slides = allSlides();
-        var tabs   = document.querySelectorAll('.carousel-tab-item');
-        var n      = slides.length;
-        var newIdx = adjDir > 0 ? (_currentSlide + 1) % n : (_currentSlide - 1 + n) % n;
-
-        // Step 1 — disable transitions and strip every inline style so the
-        //   CSS class rules take full control.  All in one synchronous block
-        //   so the browser paints only the final state (no intermediate flash).
-        slides.forEach(function(el) {
-          el.style.transition  = 'none';
-          el.style.transform   = '';
-          el.style.opacity     = '';
-          el.style.visibility  = '';
-          el.style.position    = '';
-          el.style.top         = '';
-          el.style.left        = '';
-          el.style.width       = '';
-          el.style.pointerEvents = '';
-        });
-
-        // Step 2 — swap .active classes (still in the same task → single paint)
-        slides[_currentSlide].classList.remove('active');
-        if (tabs[_currentSlide]) tabs[_currentSlide].classList.remove('active');
-        _currentSlide = newIdx;
-        slides[_currentSlide].classList.add('active');
-        if (tabs[_currentSlide]) tabs[_currentSlide].classList.add('active');
-
-        // Step 3 — re-enable CSS transitions on the next animation frame
-        //   (after the browser has already painted the clean final state)
-        requestAnimationFrame(restoreTransitions);
-
-        // Update mobile counter
-        var cmi = document.getElementById('cmi');
-        if (cmi && tabs[_currentSlide]) {
-          cmi.querySelector('.cmi-tag').textContent    = tabs[_currentSlide].querySelector('.cti-tag').textContent;
-          cmi.querySelector('.cmi-title').textContent  = tabs[_currentSlide].querySelector('.cti-title').textContent;
-          cmi.querySelector('.cmi-counter').textContent = (_currentSlide + 1) + ' / ' + n;
-        }
-        document.querySelectorAll('.rm-wrap').forEach(function(w) { w.classList.add('rm-clamped'); });
-        adjSlide = null;
-      }, 290);
-    } else {
-      snapBack();
-    }
-  }, { passive: true });
-
-  vp.addEventListener('touchcancel', function() { tracking = false; snapBack(); }, { passive: true });
-})();
-
-// Mobile nav drawer: swipe right to close
-(function() {
-  var drawer = document.getElementById('mobileNavDrawer');
-  if (!drawer) return;
-  var sx = 0;
-  drawer.addEventListener('touchstart', function(e) {
-    sx = e.touches[0].clientX;
-  }, { passive: true });
-  drawer.addEventListener('touchend', function(e) {
-    if (e.changedTouches[0].clientX - sx > 55) closeMobileNav();
-  }, { passive: true });
-})();
-
-// Lightbox: swipe down to close
-(function() {
-  var lb = document.getElementById('lightbox');
-  if (!lb) return;
-  var sy = 0;
-  lb.addEventListener('touchstart', function(e) {
-    sy = e.touches[0].clientY;
-  }, { passive: true });
-  lb.addEventListener('touchend', function(e) {
-    if (e.changedTouches[0].clientY - sy > 65) {
-      lb.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-  }, { passive: true });
-})();
-</script>
+<dialog id="viewer" aria-label="Artwork">
+  <form method="dialog"><button>Close</button></form>
+  <img alt="">
+</dialog>
 </body>
 </html>
