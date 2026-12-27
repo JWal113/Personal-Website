@@ -1,12 +1,12 @@
 # Jacob (Jake) Waldo
 
-> Personal portfolio website for Jacob Waldo — incoming Goldman Sachs Risk Analyst, quantitative researcher, and artist.
+> Personal portfolio website for Jacob Waldo — Risk Analyst at Goldman Sachs, quantitative researcher, and artist.
 
 ## About
 
 Jake studied at the University of Southern California (B.S. Economics & Data Science, Aug 2024 – Dec 2026), previously at Chapman University (transferred 2024, 4.0 GPA). He holds a 3.97 GPA at USC and has passed the FRM® Part I exam (August 2025, 76th–100th percentile across all four domains).
 
-He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 2026, Dallas, TX) and has accepted a return offer as a full-time Risk Analyst starting Feb 2027.
+He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 2026, Dallas, TX) and returned full time as a Risk Analyst (from Jan 2027).
 
 ## Research & Projects
 
@@ -18,9 +18,9 @@ He completed a summer as an AWM Market Risk Analyst at Goldman Sachs (Jun–Aug 
 
 ## Experience
 
-- **Goldman Sachs** — Incoming Risk Analyst, Dallas TX (Feb 2027)
+- **Goldman Sachs** — Risk Analyst, Dallas TX (from Jan 2027)
 - **Goldman Sachs** — AWM Summer Market Risk Analyst, Dallas TX (Jun–Aug 2026): briefed the Chief Market Risk Officer three times; built a team-wide app consolidating three risk systems (~4 hours saved per analyst weekly); automated daily KRI indices and heat map refresh, adding a REIT/mREIT real estate indicator with AR(1) smoothing
-- **USC Dornsife** — Supplemental Instruction Leader for ECON 317: Statistics for Economists (Aug 2025–Present); leads 3 sessions/week for ~100 students
+- **USC Dornsife** — Supplemental Instruction Leader for ECON 317: Statistics for Economists (Aug 2025–Dec 2026); led 3 sessions/week for ~100 students
 - **USC** — Undergraduate Research Assistant with Dr. James Alcala investigating LLM bias (Jun 2025–Jan 2026)
 
 ## Skills & Credentials
