@@ -18,7 +18,7 @@ function showDay(x) {
   cursor.style.left = `${high[i].x / 364 * 100}%`;
 }
 day.addEventListener('input', () => showDay(+day.value));
-$('.plot svg').addEventListener('pointermove', (e) => {
+$('.chart .plot svg').addEventListener('pointermove', (e) => {
   const box = e.currentTarget.getBoundingClientRect();
   showDay((e.clientX - box.left) / box.width * 364);
 });

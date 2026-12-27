@@ -64,7 +64,10 @@ h1 a { text-decoration-thickness: .055em; text-underline-offset: .1em; }
 .stage > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .25s ease-out; }
 .teach { object-position: 22% 40%; }
 .draw { object-position: 50% 18%; }
-.risk { background: var(--magenta); --band: var(--paper); --under: var(--magenta); }
+.risk { display: flex; flex-direction: column; padding: 1.25rem 1.5rem 0 1.25rem; background: var(--paper); border: 1px solid var(--line); }
+.risk p { font-weight: 600; }
+.risk .plot { flex: 1; height: auto; min-height: 0; margin-top: 1.25rem; }
+.risk svg { position: absolute; inset: 0; }
 .risk, .draw { opacity: 0; }
 .hero:has(h1 a[href="#work"]:is(:hover, :focus-visible)) .risk,
 .hero:has(h1 a[href="#art"]:is(:hover, :focus-visible)) .draw { opacity: 1; }
