@@ -54,7 +54,7 @@ nav { display: flex; gap: clamp(1rem, 3vw, 2rem); }
 
 /* Opening */
 .hero { display: grid; gap: clamp(1.75rem, 3.5vw, 3rem) var(--gap); padding-top: clamp(1rem, 3vw, 2.5rem); }
-h1 { font-size: clamp(2.6rem, 7.2vw, 6.4rem); line-height: 1; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.6rem, 5.6vw, 5rem); line-height: 1.02; letter-spacing: -.035em; }
 h1 a { text-decoration-thickness: .055em; text-underline-offset: .1em; }
 .intro { font-size: 1.25rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
@@ -63,7 +63,8 @@ h1 a { text-decoration-thickness: .055em; text-underline-offset: .1em; }
 .stage { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #20262a; }
 .stage > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity .25s ease-out; }
 .teach { object-position: 22% 40%; }
-.draw { object-position: 50% 18%; }
+.draw { display: flex; justify-content: center; gap: 1.5rem; padding: 1.5rem; background: var(--ink); }
+.draw img { height: 100%; width: auto; min-width: 0; object-fit: contain; }
 .risk { display: flex; flex-direction: column; padding: 1.25rem 1.5rem 0 1.25rem; background: var(--paper); border: 1px solid var(--line); }
 .risk p { font-weight: 600; }
 .risk .plot { flex: 1; height: auto; min-height: 0; margin-top: 1.25rem; }
@@ -73,7 +74,8 @@ h1 a { text-decoration-thickness: .055em; text-underline-offset: .1em; }
 .hero:has(h1 a[href="#art"]:is(:hover, :focus-visible)) .draw { opacity: 1; }
 @media (min-width: 60rem) {
   .hero { grid-template-columns: 4fr 8fr; }
-  h1 { grid-column: 1 / -1; }
+  h1 { grid-column: 1 / -1; text-wrap: wrap; }
+  h1 a { white-space: nowrap; }
   .stage { aspect-ratio: auto; height: clamp(20rem, 48vh, 34rem); }
 }
 
